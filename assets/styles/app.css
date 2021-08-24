@@ -1,0 +1,31 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+body {
+    background-color: #0d1117;
+}
+
+.product-card img {
+    transition: transform 0.3s ease-in-out;
+}
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+
+figure.zoom {
+    background-position: 100% 100%;
+    position: relative;
+    overflow: hidden;
+
+    background-image: url(../images/background.png)
+}
+figure.zoom img:hover {
+    opacity: 0;
+}
+figure.zoom img {
+    transition: opacity 0.5s;
+    display: block;
+    width: 100%;
+}
