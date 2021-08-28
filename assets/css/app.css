@@ -6,8 +6,12 @@ body {
     font-family: 'BrownStd Regular', sans-serif;
 }
 
-h1 {
+h1, .this-bold {
     font-family: 'BrownStd Bold', sans-serif;
+}
+
+.this-light {
+    font-family: 'BrownStd Light', sans-serif;
 }
 
 .gradient {
