@@ -30,9 +30,6 @@ export default {
     navbar,
     footerLayout,
   },
-  methods: {
-
-  }
 }
 </script>
 
