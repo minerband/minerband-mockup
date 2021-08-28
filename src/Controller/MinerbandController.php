@@ -13,7 +13,7 @@ class MinerbandController extends AbstractController
      * @Route("/", name="minerband")
      * * @Route("/{route}", name="minerband_pages", requirements={"route"="^.+"})
      */
-    public function index(Request $request, String $route = ''): Response
+    public function index(Request $request, string $route = ''): Response
     {
         switch ($route) {
             case 'login':
