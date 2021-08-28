@@ -11,8 +11,12 @@
     {% endblock %}
 </head>
 <body class="leading-normal tracking-normal text-white gradient bg-black">
-
-<div id="app"></div>
+{% block body %}
+    <div id="app">
+        <router-link to="/index">hello</router-link>
+        <router-view/>
+    </div>
+{% endblock %}
 
 {% block javascripts %}
     {{ encore_entry_script_tags('app') }}

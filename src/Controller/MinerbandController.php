@@ -13,9 +13,12 @@ class MinerbandController extends AbstractController
      * @Route("/", name="minerband")
      * * @Route("/{route}", name="minerband_pages", requirements={"route"="^.+"})
      */
-    public function index(Request $request): Response
+    public function index(Request $request, String $route = ''): Response
     {
         switch ($route) {
+            case 'login':
+                $title = "Login - Calculer votre hash et informez vous sur la crypto !";
+                break;
             default:
                 $title = "Minerband - Calculer votre hash et informez vous sur la crypto !";
                 break;
