@@ -10,6 +10,9 @@ module.exports = {
                     'purple': '#422665'
                 }
             },
+            boxShadow: {
+                'minerband': '0 0 50px 0 #6BC4CA',
+            }
         },
     },
     variants: {

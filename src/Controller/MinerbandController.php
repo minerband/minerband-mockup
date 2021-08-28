@@ -16,8 +16,8 @@ class MinerbandController extends AbstractController
     public function index(Request $request, string $route = ''): Response
     {
         switch ($route) {
-            case 'login':
-                $title = "Login - Calculer votre hash et informez vous sur la crypto !";
+            case 'hash':
+                $title = "Minerband - Calculatrice Hash • Calculez votre vitesse de minage grâce à la calculatrice hash";
                 break;
             default:
                 $title = "Minerband - Calculer votre hash et informez vous sur la crypto !";
