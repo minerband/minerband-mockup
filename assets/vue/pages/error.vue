@@ -6,12 +6,12 @@
       <h1 class="text-6xl">Page introuvable</h1>
       <p class="mt-4 text-gray-200 this-light text-lg">Vérifiez l'URL et réessayez</p>
       <div class="block md:flex md:space-x-4">
-        <a href="hash.html"
-           class="flex bg-white hover:bg-gray-200 text-minerband mx-auto lg:mx-0 hover:underline font-bold rounded-full my-4 md:my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+        <span @click="$router.back()"
+           class="cursor-pointer flex bg-white hover:bg-gray-200 text-minerband mx-auto lg:mx-0 hover:underline font-bold rounded-full my-4 md:my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
           Revenir en arrière
-        </a>
-        <a href="hash.html"
-           class="flex bg-gray-200 hover:bg-white text-minerband mx-auto lg:mx-0 hover:underline font-bold rounded-full my-4 md:my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+        </span>
+        <a href="/contact"
+           class="cursor-pointer flex bg-gray-200 hover:bg-white text-minerband mx-auto lg:mx-0 hover:underline font-bold rounded-full my-4 md:my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
           Contacter le support
         </a>
       </div>
@@ -29,6 +29,9 @@ export default {
   components: {
     navbar,
     footerLayout,
+  },
+  methods: {
+
   }
 }
 </script>
