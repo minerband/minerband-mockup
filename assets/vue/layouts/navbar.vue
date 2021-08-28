@@ -56,7 +56,7 @@
         </div>
         <div class="space-y-1">
           <a v-for="item in navigation" :key="item.name" :href="item.href"
-             :class="[item.current ? 'text-white border-b-2' : 'text-gray-300 transition duration-200 hover:border-b-2 hover:text-white', 'w-auto block px-3 py-2 font-medium']"
+             :class="[item.current ? 'text-white' : 'text-gray-300 transition duration-200 hover:text-white', 'w-auto block px-3 py-2 font-medium']"
              :aria-current="item.current ? 'page' : undefined">{{ item.name }}</a>
         </div>
       </div>
