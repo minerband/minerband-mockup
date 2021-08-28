@@ -6,7 +6,7 @@
         <div class="block m-auto">
           <input class="outline-none block text-center text-9xl this-bold w-full bg-opacity-0 bg-transparent border-none"
                  type="text"
-                 value="0"
+                 v-model="hash"
                  placeholder="0"
           >
 
@@ -32,6 +32,11 @@ export default {
   components: {
     navbar,
     footerLayout,
+  },
+  data() {
+    return {
+      hash: 0,
+    }
   },
 }
 </script>
