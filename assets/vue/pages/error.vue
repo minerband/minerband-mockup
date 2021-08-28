@@ -1,5 +1,5 @@
 <template>
-  <navbar></navbar>
+  <navbar/>
   <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center h-screen">
     <div class="m-auto">
       <p class="text-5xl text-minerband-cyan this-bold">404</p>
@@ -17,7 +17,7 @@
       </div>
     </div>
   </div>
-  <footer-layout></footer-layout>
+  <footer-layout/>
 </template>
 
 <script>
