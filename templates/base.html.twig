@@ -4,14 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="build/images/logo_minerband.svg">
-    <title>{% block title %}Minerband - Calculer votre hash et informez vous sur la crypto !{% endblock %}</title>
+    <title>{{ title }}</title>
     {% block stylesheets %}
         {{ encore_entry_link_tags('tailwind') }}
         {{ encore_entry_link_tags('font') }}
     {% endblock %}
 </head>
 <body class="leading-normal tracking-normal text-white gradient bg-black">
-{% block body %}{% endblock %}
+
+<div id="app"></div>
 
 {% block javascripts %}
     {{ encore_entry_script_tags('app') }}
