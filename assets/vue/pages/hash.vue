@@ -9,7 +9,13 @@
                  value="0"
                  placeholder="0"
           >
-          <p class="block text-center m-auto text-4xl w-full">H/s</p>
+
+          <select class="block text-center m-auto text-4xl">
+            <option class="text-lg">H/s</option>
+            <option class="text-lg">kH/s</option>
+            <option class="text-lg">MH/s</option>
+            <option class="text-lg">GH/s</option>
+          </select>
         </div>
       </div>
     </div>
