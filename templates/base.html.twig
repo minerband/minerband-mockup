@@ -3,12 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}JuggTheKush | Your favorite deep kush pack online store{% endblock %}</title>
+    <link rel="icon" href="build/images/logo_minerband.svg">
+    <title>{% block title %}Minerband - Calculer votre hash et informez vous sur la crypto !{% endblock %}</title>
     {% block stylesheets %}
         {{ encore_entry_link_tags('tailwind') }}
+        {{ encore_entry_link_tags('font') }}
     {% endblock %}
 </head>
-<body>
+<body class="leading-normal tracking-normal text-white gradient bg-black">
 {% block body %}{% endblock %}
 
 {% block javascripts %}

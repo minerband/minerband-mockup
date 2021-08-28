@@ -4,21 +4,18 @@ module.exports = {
     theme: {
         extend: {
             colors: {
-                kush: {
-                    light: '#59BF2A',
-                    DEFAULT: '#53A62D',
-                    dark: '#447322',
-                    hash: '#374016',
-                    black: '#0d1117',
-                },
-                card: {
-                    DEFAULT: '#010409',
-                },
+                minerband: {
+                    DEFAULT: '#211361',
+                    'cyan': '#6BC4CA',
+                    'purple': '#422665'
+                }
             },
         },
     },
     variants: {
-        extend: {},
+        extend: {
+            borderWidth: ['hover'],
+        },
     },
     plugins: [],
 }

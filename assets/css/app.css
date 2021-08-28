@@ -1,0 +1,21 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+body {
+    font-family: 'BrownStd Regular', sans-serif;
+}
+
+h1 {
+    font-family: 'BrownStd Bold', sans-serif;
+}
+
+.gradient {
+    background: radial-gradient(at top left, #6BC4CA -10%, #211361 22%, #211361 72%, #422665 100%);
+}
+
+@media screen and (max-width: 767px) {
+    .gradient {
+        background: radial-gradient(at top left, #211361 72%, #422665 100%);
+    }
+}

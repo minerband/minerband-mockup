@@ -18,7 +18,8 @@ Encore
     // only needed for CDN's or sub-directory deploy
     //.setManifestKeyPrefix('build/')
 
-    .addStyleEntry('tailwind', './assets/styles/app.css')
+    .addStyleEntry('tailwind', './assets/css/app.css')
+    .addStyleEntry('font', './assets/css/font.css')
 
     /*
      * ENTRY CONFIG
@@ -26,10 +27,8 @@ Encore
      * Each entry will result in one JavaScript file (e.g. app.js)
      * and one CSS file (e.g. app.css) if your JavaScript imports CSS.
      */
-    .addEntry('app', './assets/app.js')
-    .addEntry('homepage', './assets/js/homepage.js')
-    .addEntry('pack', './assets/js/pack.js')
-    .addEntry('product', './assets/js/product.js')
+    .addEntry('app', './assets/js/app.js')
+    .addEntry('homepage', './assets/js/pages/homepage.js')
 
     // enables the Symfony UX Stimulus bridge (used in assets/bootstrap.js)
     .enableStimulusBridge('./assets/controllers.json')
@@ -92,7 +91,7 @@ if (Encore.isProduction()) {
     Encore.addPlugin(new PurgeCssPlugin({
         paths: glob.sync([
             path.join(__dirname, 'templates/**/*.html.twig'),
-            path.join(__dirname, 'assets/js/vue/**/*.vue'),
+            path.join(__dirname, 'assets/vue/**/*.vue'),
         ]),
         content: ["**/*.twig", "**/*.vue"],
         defaultExtractor: (content) => {
