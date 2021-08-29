@@ -15,7 +15,7 @@
               placeholder="0"
           >
 
-          <select class="block text-center m-auto text-3xl md:text-4xl">
+          <select class="block text-center m-auto text-3xl md:text-4xl bg-transparent border-none outline-none">
             <option class="text-lg">H/s</option>
             <option class="text-lg">kH/s</option>
             <option class="text-lg">MH/s</option>

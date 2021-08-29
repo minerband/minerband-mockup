@@ -13,30 +13,30 @@
         </div>
         <div class="flex-1 flex items-center justify-center md:items-stretch md:justify-start">
           <div class="flex-shrink-0 flex items-center">
-            <a href="/">
+            <router-link to="/">
               <img class="block lg:hidden h-8 w-auto"
                    src="@/images/minerband_white_wordmark.svg" alt="Workflow">
               <img class="hidden lg:block h-8 w-auto"
                    src="@/images/minerband_white_wordmark.svg"
                    alt="Workflow">
-            </a>
+            </router-link>
           </div>
           <div class="hidden md:block md:ml-6">
             <div class="flex space-x-4 text-sm">
-              <a v-for="item in navigation" :key="item.name" :href="item.href"
+              <router-link v-for="item in navigation" :key="item.name" :to="item.href"
                  :class="[item.current ? 'text-white border-b-2' : 'text-gray-300 transition duration-200 hover:border-b-2 hover:text-white', 'px-3 py-2 font-medium']"
-                 :aria-current="item.current ? 'page' : undefined">{{ item.name }}</a>
+                 :aria-current="item.current ? 'page' : undefined">{{ item.name }}</router-link>
             </div>
           </div>
         </div>
         <div
             class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0 space-x-4 hidden md:flex">
-          <a href="connexion.html" class="rounded-md py-2 px-4 text-white">
+          <router-link to="connexion.html" class="rounded-md py-2 px-4 text-white">
             Se connecter
-          </a>
-          <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
+          </router-link>
+          <router-link to="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
             S'inscrire
-          </a>
+          </router-link>
         </div>
       </div>
     </div>
@@ -44,20 +44,20 @@
     <DisclosurePanel class="md:hidden" id="mobile-menu">
       <div class="px-2 pt-4 pb-3 space-y-4 bg-minerband bg-opacity-90 backdrop-filter backdrop-blur-sm rounded-b-md">
         <div class="flex items-center relative space-x-4 justify-center ">
-          <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
+          <router-link to="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
             Se connecter
-          </a>
-          <a href="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
+          </router-link>
+          <router-link to="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
             S'inscrire
-          </a>
+          </router-link>
         </div>
         <div class="w-full py-2">
           <div class="h-0.5 opacity-25 mx-auto w-64 my-0 py-0 bg-minerband-cyan"></div>
         </div>
         <div class="space-y-1">
-          <a v-for="item in navigation" :key="item.name" :href="item.href"
+          <router-link v-for="item in navigation" :key="item.name" :to="item.href"
              :class="[item.current ? 'text-white' : 'text-gray-300 transition duration-200 hover:text-white', 'w-auto block px-3 py-2 font-medium']"
-             :aria-current="item.current ? 'page' : undefined">{{ item.name }}</a>
+             :aria-current="item.current ? 'page' : undefined">{{ item.name }}</router-link>
         </div>
       </div>
     </DisclosurePanel>
@@ -69,9 +69,9 @@ import {Disclosure, DisclosureButton, DisclosurePanel, Menu, MenuButton, MenuIte
 import {BellIcon, MenuIcon, XIcon} from '@heroicons/vue/outline'
 
 const navigation = [
-  {name: 'Calculateur de hash', href: '#', current: true},
-  {name: 'Comparateur de matériel', href: '#', current: false},
-  {name: 'Blog', href: '#', current: false},
+  {name: 'Calculateur de hash', href: 'hash', current: true},
+  {name: 'Comparateur de matériel', href: 'comparer', current: false},
+  {name: 'Blog', href: 'blog', current: false},
 ]
 
 export default {

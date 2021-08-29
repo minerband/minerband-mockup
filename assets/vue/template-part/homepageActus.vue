@@ -8,7 +8,7 @@
         <div class="h-1 mx-auto gradient w-64 opacity-25 my-0 py-0 rounded-t"></div>
       </div>
       <div class="w-full md:w-1/3 p-6 flex flex-col flex-grow flex-shrink">
-        <a href="article.html">
+        <router-link to="article.html">
           <div class="flex-1 bg-white rounded-t rounded-b-none overflow-hidden shadow">
             <img src="@/images/23c7ff1dfd4e681507472ef2adcc6b1b0a7956252f6a6fa44c852fb04015b2cb.jpg"
                  alt="">
@@ -36,10 +36,10 @@
               </p>
             </div>
           </div>
-        </a>
+        </router-link>
       </div>
       <div class="w-full md:w-1/3 p-6 flex flex-col flex-grow flex-shrink">
-        <a href="article.html">
+        <router-link to="article.html">
           <div class="flex-1 bg-white rounded-t rounded-b-none overflow-hidden shadow">
             <img src="@/images/b6b467179fe8c7000f3129a2f8b234afb99dc6d4f9dae2743314a10347ba8dae.jpg"
                  alt="">
@@ -66,10 +66,10 @@
               </p>
             </div>
           </div>
-        </a>
+        </router-link>
       </div>
       <div class="w-full md:w-1/3 p-6 flex flex-col flex-grow flex-shrink">
-        <a href="article.html">
+        <router-link to="article.html">
           <div class="flex-1 bg-white rounded-t rounded-b-none overflow-hidden shadow">
             <img src="@/images/c29ba5eecb065f6537b2507c80d35ebb8f048f114a896d0f3189acfda25600b8.jpg"
                  alt="">
@@ -95,14 +95,14 @@
               </p>
             </div>
           </div>
-        </a>
+        </router-link>
       </div>
     </div>
     <div class="justify-center flex">
-      <a href="articles.html"
+      <router-link to="articles.html"
          class="bg-minerband text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
         Parcourir tous les articles
-      </a>
+      </router-link>
     </div>
   </section>
 </template>

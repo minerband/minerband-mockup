@@ -40,12 +40,12 @@
       <h3 class="my-4 text-3xl leading-tight">
         Nous tenons compte de tous les messages que vous nous envoyez !
       </h3>
-      <a href="contact.html">
+      <router-link to="contact.html">
         <button
             class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
           Nous contacter
         </button>
-      </a>
+      </router-link>
     </section>
   </section>
   <footer-layout/>

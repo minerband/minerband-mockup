@@ -16,10 +16,10 @@
             Vérifiez les gains potentiels de votre matériel grâce à notre calculateur de hash mis à jour en
             temps réel
           </p>
-          <a href="hash.html"
+          <router-link to="hash.html"
              class="bg-minerband text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
             Calculer votre hash
-          </a>
+          </router-link>
         </div>
         <div class="w-full sm:w-1/2 p-6">
           <img src="@/images/undraw_Calculator_0evy.svg" alt="Calculatrice">
@@ -37,10 +37,10 @@
             <p class="text-gray-600 mb-8">
               Comparez les gains potentiels de votre matériel avec d'autres composants
             </p>
-            <a href="comparer.html"
+            <router-link to="comparer.html"
                class="bg-minerband text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
               Comparez votre matériel
-            </a>
+            </router-link>
           </div>
         </div>
       </div>
