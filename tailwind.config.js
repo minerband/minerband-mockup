@@ -13,7 +13,10 @@ module.exports = {
             },
             boxShadow: {
                 'minerband': '0 0 50px 0 #6BC4CA',
-            }
+            },
+            zIndex: {
+                '-100': '-100',
+            },
         },
         fontFamily: {
             'sans': ['GilroyLight', 'system-ui'],
