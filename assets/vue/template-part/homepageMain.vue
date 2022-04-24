@@ -17,14 +17,14 @@
           Disponible sur toutes les plateformes !
         </p>
         <div class="space-y-4 md:space-x-0 md:space-x-4 pt-5 block">
-          <router-link to="hash.html"
+          <router-link to="download"
                        class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full py-5 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300">
             <div class="inline-flex items-baseline space-x-2">
               <DownloadIcon class="h-6 self-center"/>
               <span>Télécharger l'application</span>
             </div>
           </router-link>
-          <router-link to="hash.html"
+          <router-link to="calculator"
                        class="mx-auto lg:mx-0 hover:underline border-white border text-white hover:text-gray-800 hover:bg-white font-bold rounded-full py-5 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300">
             <span>Calculer votre hash</span>
           </router-link>
