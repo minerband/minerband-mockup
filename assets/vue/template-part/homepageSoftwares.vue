@@ -1,8 +1,8 @@
 <template>
   <section>
-    <div class="container mx-auto m-8">
+    <div class="container px-4 mx-auto m-8">
       <h2 class="sr-only">Nos applications</h2>
-      <div class="md:grid grid-cols-3 gap-3 grid-flow-col auto-cols-min space-y-3 md:space-y-0">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
 
         <div class="transform hover:-translate-y-2 duration-200">
           <router-link to="calculator">
@@ -18,11 +18,11 @@
           </router-link>
         </div>
 
-        <div class="transform md:-translate-y-3 hover:-translate-y-5 duration-200">
+        <div class="transform md:-translate-y-3 hover:-translate-y-5 duration-200 order-first md:order-none">
           <router-link to="download">
             <div class="bg-gradient-to-br from-blue-400 to-indigo-600 p-4 rounded-xl grid grid-cols-3 gap-4">
               <img src="@/images/undraw_progressive_app_m-9-ms.svg" alt="Application"
-                   class="w-full transform -translate-y-10">
+                   class="w-full md:transform -translate-y-10">
               <div class="block col-span-2 space-y-2">
                 <h3 class="text-minerband-dark font-grandis uppercase text-center w-full md:text-left text-lg md:text-xl font-bold leading-tight break-all">
                   Application</h3>
