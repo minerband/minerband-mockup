@@ -5,6 +5,7 @@ module.exports = {
         extend: {
             colors: {
                 minerband: {
+                    'dark': '#030512',
                     DEFAULT: '#211361',
                     'cyan': '#6BC4CA',
                     'purple': '#422665'
@@ -13,6 +14,12 @@ module.exports = {
             boxShadow: {
                 'minerband': '0 0 50px 0 #6BC4CA',
             }
+        },
+        fontFamily: {
+            'grandis-bold': ['GrandisBold', 'system-ui'],
+            'grandis': ['GrandisMedium', 'system-ui'],
+            'gilroy-bold': ['GilroyExtraBold', 'system-ui'],
+            'gilroy': ['GilroyLight', 'system-ui'],
         },
     },
     variants: {
