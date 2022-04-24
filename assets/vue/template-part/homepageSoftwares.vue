@@ -4,7 +4,7 @@
       <h2 class="sr-only">Nos applications</h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
 
-        <div class="transform hover:-translate-y-2 duration-200">
+        <div class="md:transform hover:-translate-y-2 duration-200">
           <router-link to="calculator">
             <div class="bg-gray-900 rounded-xl p-4 grid grid-cols-3 gap-4">
               <img src="@/images/undraw_Calculator_0evy.svg" alt="Calculatrice" class="w-full">
@@ -18,7 +18,7 @@
           </router-link>
         </div>
 
-        <div class="transform md:-translate-y-3 hover:-translate-y-5 duration-200 order-first md:order-none">
+        <div class="md:transform md:-translate-y-3 hover:-translate-y-5 duration-200 order-first md:order-none">
           <router-link to="download">
             <div class="bg-gradient-to-br from-blue-400 to-indigo-600 p-4 rounded-xl grid grid-cols-3 gap-4">
               <img src="@/images/undraw_progressive_app_m-9-ms.svg" alt="Application"
@@ -34,7 +34,7 @@
           </router-link>
         </div>
 
-        <div class="transform hover:-translate-y-2 duration-200">
+        <div class="md:transform hover:-translate-y-2 duration-200">
           <router-link to="compare">
             <div class="bg-gray-900 rounded-xl p-4 grid grid-cols-3 gap-4">
               <img src="@/images/undraw_split_testing_l1uw.svg" alt="Comparaison" class="w-full">
