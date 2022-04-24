@@ -22,7 +22,7 @@
               10€ en Bitcoin...</h3>
           </div>
         </router-link>
-        <router-link to="article"  class="flex w-full bg-gray-900 rounded-xl"
+        <router-link to="article" class="flex w-full bg-gray-900 rounded-xl"
              style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/01/KUcoin-6.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">PayPal lance sa propre crypto !</h3>
@@ -30,7 +30,7 @@
               de conserver des cryptos à partir de la semaine prochaine...</h3>
           </div>
         </router-link>
-        <router-link to="article"  class="flex w-full bg-gray-900 rounded-xl"
+        <router-link to="article" class="flex w-full bg-gray-900 rounded-xl"
              style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/Regulation-camera-europe-1.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Bitcoin et Ethereum poursuivent leur récupération depuis le crash du marché de mai</h3>
@@ -41,8 +41,8 @@
       </div>
     </div>
     <div class="justify-center flex">
-      <router-link to="articles.html"
-                   class="bg-minerband text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
+      <router-link to="articles"
+                   class="bg-indigo-600 text-white mx-auto lg:mx-0 hover:underline font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
         Parcourir tous les articles
       </router-link>
     </div>
