@@ -22,7 +22,7 @@
           <router-link to="download">
             <div class="bg-gradient-to-br from-blue-400 to-indigo-600 p-4 rounded-xl grid grid-cols-3 gap-4">
               <img src="@/images/undraw_progressive_app_m-9-ms.svg" alt="Application"
-                   class="w-full md:transform -translate-y-10">
+                   class="w-full transform md:-translate-y-10">
               <div class="block col-span-2 space-y-2">
                 <h3 class="text-minerband-dark font-grandis uppercase text-center w-full md:text-left text-lg md:text-xl font-bold leading-tight break-all">
                   Application</h3>
