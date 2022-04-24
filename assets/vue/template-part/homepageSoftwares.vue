@@ -1,7 +1,7 @@
 <template>
   <section class="border-b py-24">
     <div class="container max-w-5xl mx-auto m-8">
-
+      <h2 class="sr-only">Nos applications</h2>
       <div class="grid grid-cols-3 gap-3 grid-flow-col auto-cols-min">
         <router-link to="calculator" class="bg-gray-900 rounded-xl p-4 transform hover:-translate-y-2 duration-200">
           <div class="grid grid-cols-3 gap-4">
