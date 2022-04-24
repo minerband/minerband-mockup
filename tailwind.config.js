@@ -16,8 +16,10 @@ module.exports = {
             }
         },
         fontFamily: {
+            'sans': ['GilroyLight', 'system-ui'],
             'grandis-bold': ['GrandisBold', 'system-ui'],
-            'grandis': ['GrandisMedium', 'system-ui'],
+            'grandis-medium': ['GrandisMedium', 'system-ui'],
+            'grandis': ['GrandisLight', 'system-ui'],
             'gilroy-bold': ['GilroyExtraBold', 'system-ui'],
             'gilroy': ['GilroyLight', 'system-ui'],
         },

@@ -15,6 +15,13 @@
 }
 
 @font-face {
+    font-family: 'Grandislight';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Grandis Extended Light'), url('../fonts/Grandislight.woff') format('woff');
+}
+
+@font-face {
     font-family: 'GilroyExtraBold';
     font-style: normal;
     font-weight: normal;
