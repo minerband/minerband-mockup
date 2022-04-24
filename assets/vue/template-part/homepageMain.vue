@@ -1,5 +1,5 @@
 <template>
-  <div class="pt-24" id="first-section">
+  <div id="first-section">
     <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center">
       <div class="flex flex-col w-full md:w-1/2 justify-center items-start text-center md:text-left space-y-8">
         <h1 class="text-white font-grandis capitalize text-center w-full md:text-left text-5xl md:text-7xl font-bold leading-tight">

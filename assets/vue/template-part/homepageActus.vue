@@ -1,5 +1,5 @@
 <template>
-  <section class="bg-white border-b py-8">
+  <section>
     <div class="container mx-auto flex flex-wrap py-4">
       <h2 class="w-full my-2 text-5xl font-bold leading-tight text-center text-gray-800">
         Dernières <span class="text-minerband-cyan">actualités</span>

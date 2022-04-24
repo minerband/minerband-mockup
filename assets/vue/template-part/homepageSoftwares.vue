@@ -1,5 +1,5 @@
 <template>
-  <section class="border-b py-24">
+  <section>
     <div class="container max-w-5xl mx-auto m-8">
       <h2 class="sr-only">Nos applications</h2>
       <div class="grid grid-cols-3 gap-3 grid-flow-col auto-cols-min">

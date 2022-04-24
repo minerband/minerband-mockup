@@ -1,9 +1,11 @@
 <template>
   <div class="bg-minerband-dark">
     <navbar/>
+    <div class="space-y-24 py-24">
       <homepage-main/>
       <homepage-softwares/>
       <homepage-actus/>
+    </div>
     <!--    <section class="container mx-auto text-center py-6 mb-12">-->
     <!--      <h2 class="w-full my-2 text-5xl font-bold leading-tight text-center text-white">-->
     <!--        Un problème ?-->
