@@ -2,11 +2,19 @@
   <div id="first-section">
     <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center">
       <div class="flex flex-col w-full md:w-1/2 justify-center items-start text-center md:text-left space-y-8">
-        <h1 class="text-white font-grandis capitalize text-center w-full md:text-left text-5xl md:text-7xl font-bold leading-tight">
-          Calculez la rentabilité de <span class="text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-indigo-600 font-grandis-bold">votre PC !</span>
-        </h1>
+        <div class="relative">
+          <span
+              class="top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-gray-900 opacity-30 font-grandis-bold lowercase text-center w-full md:text-left hidden md:block lg:text-9xl text-8xl font-bold leading-tight absolute">
+          minerband</span>
+          <h1 class="text-white font-grandis capitalize text-center w-full md:text-left text-5xl md:text-7xl font-bold leading-tight relative z-10">
+            Calculez la rentabilité de <span
+              class="text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-indigo-600 font-grandis-bold">votre PC !</span>
+          </h1>
+
+        </div>
         <p class="leading-normal text-lg text-gray-500">
-          Venez découvrir le logiciel vous permettant de connaître et calculer la rentabilité de votre machine. Disponible sur toutes les plateformes !
+          Venez découvrir le logiciel vous permettant de connaître et calculer la rentabilité de votre machine.
+          Disponible sur toutes les plateformes !
         </p>
         <div class="space-y-4 md:space-x-0 md:space-x-4 pt-5 block">
           <router-link to="hash.html"
@@ -24,7 +32,7 @@
       </div>
       <!--Right Col-->
       <div class="w-full md:w-1/2 py-6 text-center">
-        <img class="w-full z-50" src="@/images/cryptomining.svg"
+        <img class="w-full relative z-10" src="@/images/cryptomining.svg"
              alt="Cartes graphiques minant du Bitcoin"/>
       </div>
     </div>
