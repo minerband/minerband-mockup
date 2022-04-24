@@ -24,7 +24,7 @@
           <div class="hidden md:block md:ml-6">
             <div class="flex space-x-4 text-sm">
               <router-link v-for="item in navigation" :key="item.name" :to="item.href"
-                 :class="[item.current ? 'text-white border-b-2' : 'text-gray-300 transition duration-200 hover:border-b-2 hover:text-white', 'px-3 py-2 font-medium']"
+                 :class="[item.current ? 'text-white border-b-2 border-blue-400 font-gilroy-bold' : 'text-gray-300 transition duration-200 hover:border-b-2 hover:text-white', 'px-3 py-2 font-medium']"
                  :aria-current="item.current ? 'page' : undefined">{{ item.name }}</router-link>
             </div>
           </div>
@@ -42,7 +42,7 @@
     </div>
 
     <DisclosurePanel class="md:hidden" id="mobile-menu">
-      <div class="px-2 pt-4 pb-3 space-y-4 bg-minerband bg-opacity-90 backdrop-filter backdrop-blur-sm rounded-b-md">
+      <div class="px-2 pt-4 pb-3 space-y-4 bg-minerband-dark bg-opacity-90 backdrop-filter backdrop-blur-sm rounded-b-md">
         <div class="flex items-center relative space-x-4 justify-center ">
           <router-link to="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
             Se connecter
@@ -98,9 +98,9 @@ export default {
     window.onscroll = function () {
       "use strict";
       if (document.body.scrollTop >= 20 || document.documentElement.scrollTop >= 20) {
-        myNav.classList.add('bg-minerband');
+        myNav.classList.add('bg-minerband-dark');
       } else {
-        myNav.classList.remove('bg-minerband')
+        myNav.classList.remove('bg-minerband-dark')
       }
     };
   }
