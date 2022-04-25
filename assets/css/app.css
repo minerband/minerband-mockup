@@ -1,3 +1,25 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
+
+.go-up {
+    text-decoration: none;
+    position: relative;
+    z-index: 1;
+}
+
+.go-up:after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: 60%;
+    left: -0.1em;
+    right: -0.1em;
+    bottom: 0;
+    transition: top 200ms cubic-bezier(0, 0.8, 0.13, 1);
+    background-color: #4F46E5
+}
+
+.go-up:hover:after {
+    top: 0;
+}
