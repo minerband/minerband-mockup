@@ -3,14 +3,14 @@ import '../bootstrap';
 import {createApp} from "vue";
 import {createRouter, createWebHistory} from "vue-router";
 import homepage from "../vue/pages/homepage";
-import hash from "../vue/pages/hash";
+import calculator from "../vue/pages/calculator";
 import error from "../vue/pages/error";
 import contact from "../vue/pages/contact";
 import download from "../vue/pages/download";
 
 const routes = [
     {path: '/', component: homepage},
-    {path: '/hash', component: hash},
+    {path: '/calculator', component: calculator},
     {path: '/contact', component: contact},
     {path: '/download', component: download},
     {path: '/:pathMatch(.*)*', component: error},
