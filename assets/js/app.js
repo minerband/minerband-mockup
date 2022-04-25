@@ -8,10 +8,10 @@ import error from "../vue/pages/error";
 import contact from "../vue/pages/contact";
 
 const routes = [
-    { path: '/', component: homepage },
-    { path: '/hash', component: hash },
-    { path: '/contact', component: contact },
-    { path: '/:pathMatch(.*)*', component: error },
+    {path: '/', component: homepage},
+    {path: '/hash', component: hash},
+    {path: '/contact', component: contact},
+    {path: '/:pathMatch(.*)*', component: error},
 ]
 
 const router = createRouter({
