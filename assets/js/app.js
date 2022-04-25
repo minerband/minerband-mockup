@@ -6,11 +6,13 @@ import homepage from "../vue/pages/homepage";
 import hash from "../vue/pages/hash";
 import error from "../vue/pages/error";
 import contact from "../vue/pages/contact";
+import download from "../vue/pages/download";
 
 const routes = [
     {path: '/', component: homepage},
     {path: '/hash', component: hash},
     {path: '/contact', component: contact},
+    {path: '/download', component: download},
     {path: '/:pathMatch(.*)*', component: error},
 ]
 
