@@ -17,7 +17,7 @@ import homepageMain from "../template-part/homepageMain";
 import homepageSoftwares from "../template-part/homepageSoftwares";
 import homepageActus from "../template-part/homepageActus";
 import footerLayout from "../layouts/footerLayout";
-import Contact from "../template-part/contact";
+import Contact from "../template-part/contactPart";
 
 export default {
   name: "homepage",

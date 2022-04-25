@@ -23,7 +23,7 @@
 
 <script>
 export default {
-  name: "contact"
+  name: "contactPart"
 }
 </script>
 
