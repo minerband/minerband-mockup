@@ -33,7 +33,7 @@ import navbar from "../layouts/navbar";
 import footerLayout from "../layouts/footerLayout";
 
 export default {
-  name: "hash",
+  name: "calculator",
   components: {
     navbar,
     footerLayout,
