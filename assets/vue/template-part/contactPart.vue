@@ -1,5 +1,5 @@
 <template>
-  <section class="container mx-auto px-4 text-center space-y-16">
+  <section class="container mx-auto px-4 text-center space-y-8 md:space-y-16">
     <div class="relative w-full">
        <span
            class="top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-gray-900 opacity-30 font-grandis-bold lowercase text-center w-full hidden md:block lg:text-9xl text-8xl font-bold leading-tight absolute">
@@ -9,7 +9,7 @@
           class="text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-indigo-600 font-grandis-bold">problème</span> ?
       </h2>
     </div>
-    <p class="my-4 text-3xl leading-tight">
+    <p class="my-4 md:text-3xl text-xl leading-tight text-center">
       Nous tenons compte de tous les messages que vous nous envoyez !
     </p>
     <router-link to="contact">
