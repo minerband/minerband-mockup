@@ -1,5 +1,5 @@
 <template>
-  <div class="bg-minerband-dark">
+  <div>
     <navbar/>
     <div class="space-y-24 py-24">
       <homepage-main/>
