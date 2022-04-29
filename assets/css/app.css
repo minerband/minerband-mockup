@@ -23,3 +23,17 @@
 .go-up:hover:after {
     top: 0;
 }
+
+.v-enter-active,
+.v-leave-active {
+    transition: opacity .5s ease;
+}
+
+.v-enter-active {
+    transition-delay: .5s;
+}
+
+.v-enter-from,
+.v-leave-to {
+    opacity: 0;
+}
