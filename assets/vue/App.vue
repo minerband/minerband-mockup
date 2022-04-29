@@ -1,11 +1,11 @@
 <template>
   <div>
-    <router-view v-slot="{ Component, route }">
-      <transition name="fade" mode="out-in">
-        <component :is="Component"/>
-      </transition>
-    </router-view>
   </div>
+  <router-view v-slot="{ Component }">
+    <transition name="fade">
+      <component :is="Component" :key="$route.path"/>
+    </transition>
+  </router-view>
 </template>
 
 <script>
