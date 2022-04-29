@@ -1,9 +1,9 @@
 <template>
   <navbar/>
   <router-view v-slot="{ Component }">
-    <transition name="fade">
-      <component :is="Component" :key="$route.path"/>
-    </transition>
+    <Transition appear>
+      <Component :is="Component"/>
+    </Transition>
   </router-view>
   <footer-layout/>
 </template>
@@ -14,6 +14,6 @@ import FooterLayout from "./layouts/footerLayout";
 
 export default {
   name: "App",
-  components: {FooterLayout, Navbar}
+  components: {FooterLayout, Navbar},
 }
 </script>
