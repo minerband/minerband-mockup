@@ -13,31 +13,36 @@
           !
         </h1>
       </div>
-      <div class="mx-auto max-w-md bg-gray-900 rounded-xl px-8 pt-2 pb-6 space-y-4">
-        <h2 class="my-4 md:text-3xl text-xl leading-tight text-center">Connexion</h2>
+      <div class="space-y-4">
+        <div class="mx-auto max-w-md bg-gray-900 rounded-xl px-8 pt-2 pb-6 space-y-4">
+          <h2 class="my-4 md:text-3xl text-xl leading-tight text-center">Connexion</h2>
 
-        <div class="flex flex-wrap space-y-2">
-          <div class="w-full">
-            <div class="relative">
-              <label for="email" class="leading-7 text-sm text-gray-600">Email</label>
-              <input type="email" id="email" name="email"
-                     class="w-full bg-white bg-opacity-10 rounded border border-gray-300 focus:border-white focus:bg-opacity-70 text-base outline-none text-gray-300 focus:text-gray-900 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+          <div class="flex flex-wrap space-y-2">
+            <div class="w-full">
+              <div class="relative">
+                <label for="email" class="leading-7 text-sm text-gray-600">Email</label>
+                <input type="email" id="email" name="email"
+                       class="w-full bg-white bg-opacity-10 rounded border border-gray-300 focus:border-white focus:bg-opacity-70 text-base outline-none text-gray-300 focus:text-gray-900 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+              </div>
             </div>
-          </div>
-          <div class="w-full">
-            <div class="relative">
-              <label for="password" class="leading-7 text-sm text-gray-600">Mot de passe</label>
-              <input type="password" id="password" name="password"
-                     class="w-full bg-white bg-opacity-10 rounded border border-gray-300 focus:border-white focus:bg-opacity-70 text-base outline-none text-gray-300 focus:text-gray-900 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+            <div class="w-full">
+              <div class="relative">
+                <label for="password" class="leading-7 text-sm text-gray-600">Mot de passe</label>
+                <input type="password" id="password" name="password"
+                       class="w-full bg-white bg-opacity-10 rounded border border-gray-300 focus:border-white focus:bg-opacity-70 text-base outline-none text-gray-300 focus:text-gray-900 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
+              </div>
             </div>
-          </div>
-          <div class="w-full pt-4">
-            <button
-                class="flex mx-auto hover:underline border-white border text-white hover:text-gray-800 hover:bg-white font-bold rounded-full py-3 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition duration-300">
-              Continuer
-            </button>
+            <div class="w-full pt-4">
+              <button
+                  class="flex mx-auto hover:underline border-white border text-white hover:text-gray-800 hover:bg-white font-bold rounded-full py-3 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition duration-300">
+                Continuer
+              </button>
+            </div>
           </div>
         </div>
+        <p class="text-center">Vous n'avez pas de compte ?
+          <router-link to="signup" class="go-up">Inscrivez-vous</router-link>
+        </p>
       </div>
     </div>
   </div>
