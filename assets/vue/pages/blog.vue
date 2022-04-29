@@ -93,6 +93,32 @@
               solides pour Bitcoin et Ethereum reviennent...</p>
           </div>
         </router-link>
+        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+                     style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/bitifinex-panne.jpg')">
+          <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
+            <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Gagne 10€ en Bitcoin</h3>
+            <p class="text-center">Invite un ami à s'inscrire sur Minerband et vous deux allés recevoir gratuitement
+              10€ en Bitcoin...</p>
+          </div>
+        </router-link>
+        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+                     style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/01/KUcoin-6.jpg')">
+          <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
+            <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">PayPal lance sa propre crypto !</h3>
+            <p class="text-center">PayPal permettra désormais à ses utilisateurs au Royaume-Uni d'acheter, de vendre et
+              de conserver des cryptos à partir de la semaine prochaine...</p>
+          </div>
+        </router-link>
+        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+                     style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/Regulation-camera-europe-1.jpg')">
+          <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
+            <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Bitcoin et Ethereum poursuivent leur
+              récupération depuis le crash du marché de mai</h3>
+            <p class="text-center">Les principales crypto-monnaies ont terminé la semaine en force, alors que les
+              fondamentaux
+              solides pour Bitcoin et Ethereum reviennent...</p>
+          </div>
+        </router-link>
       </div>
     </div>
   </div>
