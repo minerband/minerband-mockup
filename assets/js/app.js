@@ -7,12 +7,14 @@ import calculator from "../vue/pages/calculator";
 import error from "../vue/pages/error";
 import contact from "../vue/pages/contact";
 import download from "../vue/pages/download";
+import blog from "../vue/pages/blog";
 
 const routes = [
     {path: '/', component: homepage},
     {path: '/calculator', component: calculator},
     {path: '/contact', component: contact},
     {path: '/download', component: download},
+    {path: '/blog', component: blog},
     {path: '/:pathMatch(.*)*', component: error},
 ]
 
