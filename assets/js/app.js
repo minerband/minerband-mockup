@@ -1,6 +1,5 @@
 import '../bootstrap';
 
-import {createApp} from "vue";
 import {createRouter, createWebHistory} from "vue-router";
 import homepage from "../vue/pages/homepage";
 import calculator from "../vue/pages/calculator";
@@ -25,13 +24,6 @@ const routes = [
 const router = createRouter({
     history: createWebHistory(),
     routes,
-    scrollBehavior(to, from, savedPosition) {
-        // always scroll to top
-        return { top: 0 }
-    },
 })
 
-const app = createApp({})
-
-app.use(router)
-app.mount('#app')
+export default router
