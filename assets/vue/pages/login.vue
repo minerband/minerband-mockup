@@ -19,14 +19,14 @@
         <div class="flex flex-wrap space-y-2">
           <div class="w-full">
             <div class="relative">
-              <label for="name" class="leading-7 text-sm text-gray-600">Email</label>
+              <label for="email" class="leading-7 text-sm text-gray-600">Email</label>
               <input type="email" id="email" name="email"
                      class="w-full bg-white bg-opacity-10 rounded border border-gray-300 focus:border-white focus:bg-opacity-70 text-base outline-none text-gray-300 focus:text-gray-900 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
             </div>
           </div>
           <div class="w-full">
             <div class="relative">
-              <label for="email" class="leading-7 text-sm text-gray-600">Mot de passe</label>
+              <label for="password" class="leading-7 text-sm text-gray-600">Mot de passe</label>
               <input type="password" id="password" name="password"
                      class="w-full bg-white bg-opacity-10 rounded border border-gray-300 focus:border-white focus:bg-opacity-70 text-base outline-none text-gray-300 focus:text-gray-900 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out">
             </div>
