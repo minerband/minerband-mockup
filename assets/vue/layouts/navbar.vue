@@ -31,11 +31,11 @@
         </div>
         <div
             class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0 space-x-4 hidden md:flex">
-          <router-link to="connexion.html" class="rounded-md py-2 px-4 text-white">
-            Se connecter
+          <router-link to="login" class="rounded-md py-2 px-4 text-white">
+            Connexion
           </router-link>
-          <router-link to="connexion.html" class="rounded-md bg-white py-2 px-4 text-black">
-            S'inscrire
+          <router-link to="signup" class="rounded-md bg-gradient-to-br from-blue-500 to-indigo-700 py-2 px-4 text-white">
+            Démarrer
           </router-link>
         </div>
       </div>
