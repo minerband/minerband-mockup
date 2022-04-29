@@ -26,11 +26,11 @@
 
 .v-enter-active,
 .v-leave-active {
-    transition: opacity .5s ease;
+    transition: opacity .3s ease;
 }
 
 .v-enter-active {
-    transition-delay: .5s;
+    transition-delay: .3s;
 }
 
 .v-enter-from,
