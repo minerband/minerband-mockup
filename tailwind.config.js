@@ -24,6 +24,9 @@ module.exports = {
                 '3/4': '75%',
                 'full': '100%',
             },
+            backgroundSize: {
+                '200': '200%',
+            },
         },
         fontFamily: {
             'sans': ['GilroyLight', 'system-ui'],
