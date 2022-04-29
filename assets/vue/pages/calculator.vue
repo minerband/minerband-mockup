@@ -1,5 +1,4 @@
 <template>
-  <navbar/>
   <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center">
     <h1 class="pt-24 md:pt-48 text-center w-full md:text-left text-6xl md:text-7xl font-bold leading-tight">
       Calculateur de <span class="text-minerband-cyan">hash</span>
@@ -25,19 +24,12 @@
       </div>
     </section>
   </div>
-  <footer-layout/>
 </template>
 
 <script>
-import navbar from "../layouts/navbar";
-import footerLayout from "../layouts/footerLayout";
 
 export default {
   name: "calculator",
-  components: {
-    navbar,
-    footerLayout,
-  },
   data() {
     return {
       hash: 0,

@@ -1,5 +1,4 @@
 <template>
-  <navbar/>
   <div class="space-y-24 py-24">
     <div class="container px-4 mx-auto space-y-16 pt-12">
       <div class="relative w-full">
@@ -60,17 +59,12 @@
       </div>
     </div>
   </div>
-  <footer-layout/>
-
 </template>
 
 <script>
-import FooterLayout from "../layouts/footerLayout";
-import Navbar from "../layouts/navbar";
 
 export default {
   name: "signup",
-  components: {FooterLayout, Navbar}
 
 }
 </script>

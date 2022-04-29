@@ -1,5 +1,4 @@
 <template>
-  <navbar/>
   <div class="container px-3 mx-auto flex flex-wrap flex-col md:flex-row items-center h-screen">
     <div class="m-auto">
       <p class="text-5xl text-minerband-cyan font-grandis-bold">404</p>
@@ -17,19 +16,12 @@
       </div>
     </div>
   </div>
-  <footer-layout/>
 </template>
 
 <script>
-import navbar from "../layouts/navbar";
-import footerLayout from "../layouts/footerLayout";
 
 export default {
   name: "error",
-  components: {
-    navbar,
-    footerLayout,
-  },
 }
 </script>
 
