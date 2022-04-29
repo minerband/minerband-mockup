@@ -7,11 +7,11 @@
            class="top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-gray-900 opacity-30 font-grandis-bold lowercase text-center w-full hidden md:block lg:text-9xl text-8xl font-bold leading-tight absolute">
           blog</span>
 
-        <h2 class="text-white font-grandis capitalize text-center w-full text-3xl md:text-5xl font-bold leading-tight relative z-10">
+        <h1 class="text-white font-grandis capitalize text-center w-full text-3xl md:text-5xl font-bold leading-tight relative z-10">
           Notre <span
             class="text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-indigo-600 font-grandis-bold">blog</span>
           !
-        </h2>
+        </h1>
       </div>
 
       <div class="grid grid-cols-1 xl:grid-cols-3 md:grid-cols-2 gap-8 md:gap-3">
