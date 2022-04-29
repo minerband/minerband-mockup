@@ -43,7 +43,7 @@
             </div>
             <div class="p-2 w-full">
               <button
-                  class="flex mx-auto hover:underline border-white border text-white hover:text-gray-800 hover:bg-white font-bold rounded-full py-5 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition duration-300">
+                  class="flex mx-auto hover:underline border-white border text-white hover:text-gray-800 hover:bg-white font-bold rounded-full py-3 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition duration-300">
                 Envoyer le message
               </button>
             </div>
