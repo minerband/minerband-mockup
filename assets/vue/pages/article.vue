@@ -76,10 +76,6 @@
                 consequatur doloremque dolorum ea error esse itaque praesentium quam quas qui reprehenderit, suscipit
                 vel veritatis! Consequatur, cupiditate eveniet fugit iste odit quibusdam?
               </p>
-              <p class="text-center pt-16 italic text-sm">Nous restons à votre écoute pour toutes questions.
-                N'hésitez pas à
-                nous contacter via le Chat.</p>
-
             </div>
 
             <div class="col-span-1 space-y-4">
