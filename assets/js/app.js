@@ -10,6 +10,7 @@ import blog from "../vue/pages/blog";
 import login from "../vue/pages/login";
 import signup from "../vue/pages/signup";
 import article from "../vue/pages/article";
+import page from "../vue/pages/page";
 
 const routes = [
     {path: '/', component: homepage},
@@ -18,6 +19,7 @@ const routes = [
     {path: '/download', component: download},
     {path: '/blog', component: blog},
     {name: 'singleArticle', path: '/blog/:slug', component: article},
+    {name: 'singlePage', path: '/page', component: page},
     {path: '/login', component: login},
     {path: '/signup', component: signup},
     {path: '/:pathMatch(.*)*', component: error},
