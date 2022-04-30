@@ -35,7 +35,8 @@
               </p>
               <figure>
                 <img src="https://journalducoin-com.exactdn.com/app/uploads/2022/04/bitifinex-panne.jpg"
-                     alt="Oui ceci est un alt" class="w-full">
+                     alt="Oui ceci est un alt"
+                     class="w-full rounded-xl">
                 <figcaption class="italic text-gray-400">An elephant at sunset</figcaption>
               </figure>
               <p class="md:text-justify text-left text-xl">
