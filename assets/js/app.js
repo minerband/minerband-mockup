@@ -17,7 +17,7 @@ const routes = [
     {path: '/contact', component: contact},
     {path: '/download', component: download},
     {path: '/blog', component: blog},
-    {path: '/blog/:slug', component: article},
+    {name: 'singleArticle', path: '/blog/:slug', component: article},
     {path: '/login', component: login},
     {path: '/signup', component: signup},
     {path: '/:pathMatch(.*)*', component: error},
