@@ -14,7 +14,7 @@
       </div>
 
       <div class="grid grid-cols-1 xl:grid-cols-3 md:grid-cols-2 gap-8 md:gap-3">
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/bitifinex-panne.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Gagne 10€ en Bitcoin</h3>
@@ -22,7 +22,7 @@
               10€ en Bitcoin...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/01/KUcoin-6.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">PayPal lance sa propre crypto !</h3>
@@ -30,7 +30,7 @@
               de conserver des cryptos à partir de la semaine prochaine...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/Regulation-camera-europe-1.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Bitcoin et Ethereum poursuivent leur
@@ -40,7 +40,7 @@
               solides pour Bitcoin et Ethereum reviennent...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/bitifinex-panne.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Gagne 10€ en Bitcoin</h3>
@@ -48,7 +48,7 @@
               10€ en Bitcoin...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/01/KUcoin-6.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">PayPal lance sa propre crypto !</h3>
@@ -56,7 +56,7 @@
               de conserver des cryptos à partir de la semaine prochaine...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/Regulation-camera-europe-1.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Bitcoin et Ethereum poursuivent leur
@@ -66,7 +66,7 @@
               solides pour Bitcoin et Ethereum reviennent...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/bitifinex-panne.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Gagne 10€ en Bitcoin</h3>
@@ -74,7 +74,7 @@
               10€ en Bitcoin...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/01/KUcoin-6.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">PayPal lance sa propre crypto !</h3>
@@ -82,7 +82,7 @@
               de conserver des cryptos à partir de la semaine prochaine...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/Regulation-camera-europe-1.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Bitcoin et Ethereum poursuivent leur
@@ -92,7 +92,7 @@
               solides pour Bitcoin et Ethereum reviennent...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/bitifinex-panne.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Gagne 10€ en Bitcoin</h3>
@@ -100,7 +100,7 @@
               10€ en Bitcoin...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/01/KUcoin-6.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">PayPal lance sa propre crypto !</h3>
@@ -108,7 +108,7 @@
               de conserver des cryptos à partir de la semaine prochaine...</p>
           </div>
         </router-link>
-        <router-link to="article" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
+        <router-link :to="{name: 'singleArticle', params: {slug: 'Ceci est un article'}}" class="bg-cover bg-no-repeat bg-center flex w-full bg-gray-900 rounded-xl"
                      style="background-image: url('https://journalducoin-com.exactdn.com/app/uploads/2022/04/Regulation-camera-europe-1.jpg')">
           <div class="bg-gradient-to-b from-transparent to-minerband-dark p-4">
             <h3 class="bottom-0 mt-24 md:mt-48 text-center font-grandis-bold">Bitcoin et Ethereum poursuivent leur
