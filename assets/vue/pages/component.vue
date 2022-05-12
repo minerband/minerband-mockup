@@ -328,7 +328,7 @@
                 <label for="table-search-carte" class="sr-only">Search</label>
                 <input type="text" id="table-search-carte"
                        class="border text-sm focus:outline-none rounded-lg block w-full pl-10 p-2.5 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                       :placeholder="`Rechercher parmi les cartes graphiques avec une puce RTX 3070`">
+                       :placeholder="`Rechercher parmi les cartes graphiques`">
               </div>
               <div class="overflow-x-auto relative rounded-lg">
                 <table class="table-auto w-full text-sm text-left text-gray-400">
@@ -339,6 +339,9 @@
                     </th>
                     <th scope="col" class="px-6 py-3">
                       Carte graphique
+                    </th>
+                    <th scope="col" class="px-6 py-3">
+                      Marque
                     </th>
                     <th scope="col" class="px-6 py-3">
                       Hash moyen
@@ -367,34 +370,12 @@
                         <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
+                          :to="{name: 'singleBrand', params: {slug: 'gigabyte'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660 SUPER</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
+                        <p>Gigabyte</p>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
@@ -405,97 +386,7 @@
                           :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660 SUPER</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        <h3>GTX 1660 SUPER</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        <h3>GTX 1660 SUPER</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        <h3>GTX 1660 SUPER</h3>
+                        GTX 1660 SUPER
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
