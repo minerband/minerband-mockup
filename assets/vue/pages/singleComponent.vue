@@ -41,6 +41,7 @@
               <p><span class="font-bold">Consommation: </span>125 W</p>
               <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
               <p><span class="font-bold">Nombre de benchmarks: </span>1.021.360</p>
+              <p><span class="font-bold">Prix: </span>250€</p>
             </div>
           </div>
         </div>
