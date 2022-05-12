@@ -48,7 +48,7 @@
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
             <div class="space-y-4">
               <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-                Derniers benchmarks avec une puce RTX 3070
+                Derniers benchmarks avec une carte graphique Gigabyte GTX 1660 SUPER Windforce 3Go
               </h2>
               <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
             </div>
@@ -60,6 +60,9 @@
                   <tr>
                     <th scope="col" class="py-3">
                       Id
+                    </th>
+                    <th scope="col" class="py-3">
+                      Carte Graphique
                     </th>
                     <th scope="col" class="py-3">
                       Puce
@@ -79,12 +82,20 @@
                         <p>2k54Sld5</p>
                       </router-link>
                     </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
                     <td class="py-4">
                       <router-link
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        <h3>GTX 1660</h3>
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -105,12 +116,20 @@
                         <p>2k54Sld5</p>
                       </router-link>
                     </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
                     <td class="py-4">
                       <router-link
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        <h3>GTX 1660</h3>
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -131,12 +150,20 @@
                         <p>2k54Sld5</p>
                       </router-link>
                     </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
                     <td class="py-4">
                       <router-link
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        <h3>GTX 1660</h3>
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -157,12 +184,20 @@
                         <p>2k54Sld5</p>
                       </router-link>
                     </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
                     <td class="py-4">
                       <router-link
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        <h3>GTX 1660</h3>
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -183,12 +218,190 @@
                         <p>2k54Sld5</p>
                       </router-link>
                     </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
                     <td class="py-4">
                       <router-link
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        <h3>GTX 1660</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660</h3>
                       </router-link>
                     </td>
                     <td class="py-4">
