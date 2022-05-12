@@ -44,8 +44,8 @@
                           clip-rule="evenodd"></path>
                   </svg>
                 </div>
-                <label for="table-search" class="sr-only">Search</label>
-                <input type="text" id="table-search"
+                <label for="table-search-puce" class="sr-only">Search</label>
+                <input type="text" id="table-search-puce"
                        class="border text-sm focus:outline-none rounded-lg block w-full pl-10 p-2.5 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
                        :placeholder="`Rechercher parmi les puces de ${$route.params.slug}`">
               </div>
