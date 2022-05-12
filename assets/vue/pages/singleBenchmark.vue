@@ -16,8 +16,8 @@
         </div>
       </div>
 
-      <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-4">
-        <div class="col-span-1">
+      <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-4">
+        <div class="col-span-1 order-2 md:order-first">
           <div class="rounded-xl bg-slate-900 p-4 space-y-4">
             <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Default_pfp.jpg" alt="" class="rounded-full">
             <p class="text-center text-xl md:text-2xl font-bold leading-tight">Gumbraise</p>
@@ -32,12 +32,115 @@
             </div>
           </div>
         </div>
-        <div class="md:col-span-2">
-          <div class="rounded-xl bg-slate-900 p-4">
-            d
+        <div class="md:col-span-2 space-y-4">
+          <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
+            <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
+              Résultats
+            </h2>
+
+            <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
+
+            <p class="text-center text-4xl py-4 font-bold">54MH/s</p>
+
+            <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div class="rounded-xl shadow-2xl text-center space-y-2 p-4">
+                <p>Coin miné</p>
+                <p class="text-3xl font-bold">ETH</p>
+              </div>
+              <div class="rounded-xl shadow-2xl text-center space-y-2 p-4">
+                <p>Algorithme utilisé</p>
+                <p class="text-3xl font-bold">Ethash</p>
+              </div>
+              <div class="rounded-xl shadow-2xl text-center space-y-2 p-4">
+                <p>Pool utilisée</p>
+                <p class="text-3xl font-bold">Ezil</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
+            <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
+              Cartes graphiques
+            </h2>
+            <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
+
+            <div class="relative space-y-4">
+              <div class="overflow-x-auto relative rounded-lg">
+                <table class="table-auto w-full text-sm text-left text-gray-400">
+                  <thead class="text-xs uppercase bg-gray-700 text-gray-400">
+                  <tr>
+                    <th scope="col" class="px-6 py-3">
+                      Image de référence
+                    </th>
+                    <th scope="col" class="px-6 py-3">
+                      Carte graphique
+                    </th>
+                    <th scope="col" class="px-6 py-3">
+                      Hash obtenu
+                    </th>
+                    <th scope="col" class="px-6 py-3">
+                      Puce
+                    </th>
+                  </tr>
+                  </thead>
+                  <tbody>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+                    <td class="px-6 py-4">
+                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
+                    </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
+                          class="hover:underline"
+                      >
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      17MH/s
+                    </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
+                          class="hover:underline"
+                      >
+                        GTX 1660 SUPER
+                      </router-link>
+                    </th>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+                    <td class="px-6 py-4">
+                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
+                    </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleComponent', params: {slug: 'nvidia-rtx-3070-fe'}}"
+                          class="hover:underline"
+                      >
+                        <h3>Nvidia RTX 3070 FE</h3>
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      31MH/s
+                    </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        RTX 3070
+                      </router-link>
+                    </th>
+                  </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="col-span-1">
+        <div class="col-span-1 order-last">
           <div class="rounded-xl bg-slate-900 p-4">
             <div>
               <p>Partager ce benchmark via</p>
