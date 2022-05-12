@@ -17,10 +17,10 @@
 
       <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-4">
         <div>
-          <div class="rounded-xl p-4 md:p-8 space-y-4 bg-white bg-opacity-20">
+          <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900 shadow-lg shadow-lime-900">
             <img src="@/images/Nvidia_(logo).svg.png" alt="" class="rounded-xl">
             <div class="w-full py-2">
-              <div class="h-0.5 mx-auto w-64 my-0 py-0 bg-green-600"></div>
+              <div class="h-0.5 mx-auto w-64 my-0 py-0 bg-lime-600"></div>
             </div>
             <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
               Nvidia
