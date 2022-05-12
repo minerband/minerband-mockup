@@ -257,7 +257,7 @@
                           :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660 SUPER</h3>
+                        GTX 1660 SUPER
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
@@ -287,7 +287,7 @@
                           :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660 SUPER</h3>
+                        GTX 1660 SUPER
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
@@ -317,7 +317,7 @@
                           :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660 SUPER</h3>
+                        GTX 1660 SUPER
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
@@ -347,7 +347,7 @@
                           :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660 SUPER</h3>
+                        GTX 1660 SUPER
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
@@ -377,7 +377,7 @@
                           :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660 SUPER</h3>
+                        GTX 1660 SUPER
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
