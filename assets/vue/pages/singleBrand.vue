@@ -22,9 +22,17 @@
             <div class="w-full py-2">
               <div class="h-0.5 mx-auto w-full bg-lime-600"></div>
             </div>
-            <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
-              Nvidia
-            </h2>
+            <p>
+              Nvidia Corporation est une entreprise américaine spécialisée dans la conception de processeurs graphiques,
+              de cartes graphiques et de puces graphiques pour PC et consoles de jeux (Xbox, PlayStation 3, Nintendo
+              Switch). Son siège est à Santa Clara en Californie.
+            </p>
+            <div>
+              <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
+              <p><span class="font-bold">Nombre de benchmarks: </span>1.021.360</p>
+              <p><span class="font-bold">Nombre de puces: </span>32</p>
+              <p><span class="font-bold">Nombre de cartes graphiques: </span>530</p>
+            </div>
           </div>
         </div>
         <div class="md:col-span-3 space-y-4">
@@ -69,47 +77,7 @@
                   </thead>
                   <tbody>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
-                    
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
-                          class="hover:underline"
-                      >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
-                    
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
-                          class="hover:underline"
-                      >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
-                    
+
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
                           :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
@@ -149,7 +117,47 @@
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
-                    
+
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      17MH/s
+                    </td>
+                    <td class="px-6 py-4">
+                      17 avril 2021
+                    </td>
+                    <td class="px-6 py-4">
+                      250€
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      17MH/s
+                    </td>
+                    <td class="px-6 py-4">
+                      17 avril 2021
+                    </td>
+                    <td class="px-6 py-4">
+                      250€
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
                           :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
