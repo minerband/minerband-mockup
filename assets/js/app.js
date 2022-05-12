@@ -13,6 +13,7 @@ import article from "../vue/pages/article";
 import page from "../vue/pages/page";
 import brands from "../vue/pages/brands";
 import singleBrand from "../vue/pages/singleBrand";
+import singlePuce from "../vue/pages/singlePuce";
 
 const routes = [
     {name: 'homePage', path: '/', component: homepage},
@@ -21,7 +22,7 @@ const routes = [
     {name: 'contactPage', path: '/contact', component: contact},
     {name: 'brandsPage', path: '/brand', component: brands},
     {name: 'singleBrand', path: '/brand/:slug', component: singleBrand},
-    {name: 'singlePuce', path: '/puce/:slug', component: singleBrand},
+    {name: 'singlePuce', path: '/puce/:slug', component: singlePuce},
     {name: 'singleComponent', path: '/component/:slug', component: singleBrand},
     {name: 'singleBenchmark', path: '/benchmark/:id', component: singleBrand},
     {name: 'downloadPage', path: '/download', component: download},
