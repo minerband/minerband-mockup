@@ -9,7 +9,7 @@
 
           <h1 class="text-white font-grandis capitalize text-center w-full text-3xl md:text-5xl font-bold leading-tight relative z-10">
             Les <span
-              class="text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-indigo-600 font-grandis-bold">composants</span>
+              class="text-transparent bg-clip-text bg-gradient-to-br from-blue-400 to-indigo-600 font-grandis-bold">cartes graphiques</span>
           </h1>
         </div>
       </div>
@@ -311,7 +311,7 @@
         <div class="md:col-span-3 space-y-4">
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
             <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-              Puces graphiques
+              Cartes graphiques
             </h2>
             <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
 
@@ -325,278 +325,184 @@
                           clip-rule="evenodd"></path>
                   </svg>
                 </div>
-                <label for="table-search-puce" class="sr-only">Search</label>
-                <input type="text" id="table-search-puce"
+                <label for="table-search-carte" class="sr-only">Search</label>
+                <input type="text" id="table-search-carte"
                        class="border text-sm focus:outline-none rounded-lg block w-full pl-10 p-2.5 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                       :placeholder="`Rechercher parmi les puces`">
+                       :placeholder="`Rechercher parmi les cartes graphiques avec une puce RTX 3070`">
               </div>
               <div class="overflow-x-auto relative rounded-lg">
                 <table class="table-auto w-full text-sm text-left text-gray-400">
                   <thead class="text-xs uppercase bg-gray-700 text-gray-400">
                   <tr>
                     <th scope="col" class="px-6 py-3">
-                      Puce
+                      Image de référence
                     </th>
                     <th scope="col" class="px-6 py-3">
-                      Constructeur
+                      Carte graphique
                     </th>
                     <th scope="col" class="px-6 py-3">
                       Hash moyen
                     </th>
                     <th scope="col" class="px-6 py-3">
+                      Puce
+                    </th>
+                    <th scope="col" class="px-6 py-3">
                       Date de sortie
+                    </th>
+                    <th scope="col" class="px-6 py-3">
+                      Prix
                     </th>
                   </tr>
                   </thead>
                   <tbody>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
+                    <td class="px-6 py-4">
+                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
+                    </td>
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660 SUPER</h3>
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17 avril 2021
+                    </td>
+                    <td class="px-6 py-4">
+                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
+                    <td class="px-6 py-4">
+                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
+                    </td>
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660 SUPER</h3>
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17 avril 2021
+                    </td>
+                    <td class="px-6 py-4">
+                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
+                    <td class="px-6 py-4">
+                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
+                    </td>
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660 SUPER</h3>
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17 avril 2021
+                    </td>
+                    <td class="px-6 py-4">
+                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
+                    <td class="px-6 py-4">
+                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
+                    </td>
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660 SUPER</h3>
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17 avril 2021
+                    </td>
+                    <td class="px-6 py-4">
+                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
+                    <td class="px-6 py-4">
+                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
+                    </td>
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
+                          class="hover:underline"
+                      >
+                        <h3>GTX 1660 SUPER</h3>
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17 avril 2021
                     </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
-                          class="hover:underline"
-                      >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
-                      </router-link>
-                    </th>
                     <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
-                          class="hover:underline"
-                      >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
-                          class="hover:underline"
-                      >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
-                          class="hover:underline"
-                      >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
-                          class="hover:underline"
-                      >
-                        <h3>RTX 3070</h3>
-                      </router-link>
-                    </th>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
-                          class="hover:underline"
-                      >
-                        Nvidia
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <td class="px-6 py-4">
-                      17 avril 2021
+                      250€
                     </td>
                   </tr>
                   </tbody>
