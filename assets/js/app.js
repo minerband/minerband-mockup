@@ -21,6 +21,7 @@ const routes = [
     {name: 'contactPage', path: '/contact', component: contact},
     {name: 'brandsPage', path: '/brands', component: brands},
     {name: 'singleBrand', path: '/brands/:slug', component: singleBrand},
+    {name: 'singlePuce', path: '/puce/:slug', component: singleBrand},
     {name: 'downloadPage', path: '/download', component: download},
     {name: 'blogPage', path: '/blog', component: blog},
     {name: 'singleArticle', path: '/blog/:slug', component: article},
