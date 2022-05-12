@@ -18,6 +18,7 @@ import singleComponent from "../vue/pages/singleComponent";
 import constructors from "../vue/pages/constructors";
 import singleConstructor from "../vue/pages/singleConstructor";
 import puce from "../vue/pages/puce";
+import component from "../vue/pages/component";
 
 const routes = [
     {name: 'homePage', path: '/', component: homepage},
@@ -30,6 +31,7 @@ const routes = [
     {name: 'singleConstructor', path: '/constructor/:slug', component: singleConstructor},
     {name: 'pucePage', path: '/puce', component: puce},
     {name: 'singlePuce', path: '/puce/:slug', component: singlePuce},
+    {name: 'componentPage', path: '/component', component: component},
     {name: 'singleComponent', path: '/component/:slug', component: singleComponent},
     {path: '/benchmark', redirect: {name: 'downloadPage'}},
     {name: 'singleBenchmark', path: '/benchmark/:id', component: singleBrand},
