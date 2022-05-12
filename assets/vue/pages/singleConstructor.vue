@@ -226,13 +226,13 @@
                       Puce
                     </th>
                     <th scope="col" class="px-6 py-3">
+                      Constructeur
+                    </th>
+                    <th scope="col" class="px-6 py-3">
                       Hash moyen
                     </th>
                     <th scope="col" class="px-6 py-3">
                       Date de sortie
-                    </th>
-                    <th scope="col" class="px-6 py-3">
-                      Prix
                     </th>
                   </tr>
                   </thead>
@@ -247,14 +247,19 @@
                         <h3>RTX 3070</h3>
                       </router-link>
                     </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
                     <td class="px-6 py-4">
                       17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
@@ -267,14 +272,19 @@
                         <h3>RTX 3070</h3>
                       </router-link>
                     </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
                     <td class="px-6 py-4">
                       17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
@@ -287,14 +297,19 @@
                         <h3>RTX 3070</h3>
                       </router-link>
                     </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
                     <td class="px-6 py-4">
                       17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
@@ -307,14 +322,19 @@
                         <h3>RTX 3070</h3>
                       </router-link>
                     </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
                     <td class="px-6 py-4">
                       17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
                     </td>
                   </tr>
                   <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
@@ -327,14 +347,144 @@
                         <h3>RTX 3070</h3>
                       </router-link>
                     </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
                       17MH/s
                     </td>
                     <td class="px-6 py-4">
                       17 avril 2021
                     </td>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
                     <td class="px-6 py-4">
-                      250€
+                      17MH/s
+                    </td>
+                    <td class="px-6 py-4">
+                      17 avril 2021
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      17MH/s
+                    </td>
+                    <td class="px-6 py-4">
+                      17 avril 2021
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      17MH/s
+                    </td>
+                    <td class="px-6 py-4">
+                      17 avril 2021
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      17MH/s
+                    </td>
+                    <td class="px-6 py-4">
+                      17 avril 2021
+                    </td>
+                  </tr>
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singlePuce', params: {slug: 'rtx-3070'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </th>
+                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                          class="hover:underline"
+                      >
+                        Nvidia
+                      </router-link>
+                    </th>
+                    <td class="px-6 py-4">
+                      17MH/s
+                    </td>
+                    <td class="px-6 py-4">
+                      17 avril 2021
                     </td>
                   </tr>
                   </tbody>
