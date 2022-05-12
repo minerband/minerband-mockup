@@ -85,6 +85,110 @@
                       </router-link>
                     </td>
                   </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
+                  <tr class="border-b border-gray-700 hover:bg-gray-600">
+                    <th scope="row" class="py-4 font-medium text-white whitespace-nowrap">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>2k54Sld5</p>
+                      </router-link>
+                    </th>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <h3>RTX 3070</h3>
+                      </router-link>
+                    </td>
+                    <td class="py-4">
+                      <router-link
+                          :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                          class="hover:underline"
+                      >
+                        <p>17MH/s</p>
+                      </router-link>
+                    </td>
+                  </tr>
                   </tbody>
                 </table>
               </div>
