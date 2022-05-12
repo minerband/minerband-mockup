@@ -12,7 +12,7 @@
     <p class="my-4 md:text-3xl text-xl leading-tight text-center">
       Nous tenons compte de tous les messages que vous nous envoyez !
     </p>
-    <router-link to="contact">
+    <router-link :to="{name: 'contactPage'}">
       <button
           class="mx-auto lg:mx-0 hover:underline bg-white text-gray-800 font-bold rounded-full my-6 py-4 px-8 shadow-lg focus:outline-none focus:shadow-outline transform transition hover:scale-105 duration-300 ease-in-out">
         Nous contacter

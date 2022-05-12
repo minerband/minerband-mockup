@@ -40,7 +40,7 @@
           </div>
         </div>
         <p class="text-center">Vous n'avez pas de compte ?
-          <router-link to="signup" class="go-up">Inscrivez-vous</router-link>
+          <router-link :to="{name: 'signupPage'}" class="go-up">Inscrivez-vous</router-link>
         </p>
       </div>
     </div>

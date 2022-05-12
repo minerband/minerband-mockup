@@ -54,7 +54,7 @@
           </div>
         </div>
         <p class="text-center">On se connait déjà ?
-          <router-link to="login" class="go-up">Connectez-vous</router-link>
+          <router-link :to="{name: 'loginPage'}" class="go-up">Connectez-vous</router-link>
         </p>
       </div>
     </div>
