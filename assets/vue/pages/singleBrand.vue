@@ -15,7 +15,7 @@
         </div>
       </div>
 
-      <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-4">
+      <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-4">
         <div>
           <div class="rounded-xl p-8 space-y-4 bg-slate-900">
             <img src="@/images/Nvidia_(logo).svg.png" alt="" class="rounded-xl">
