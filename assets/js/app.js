@@ -15,6 +15,7 @@ import page from "../vue/pages/page";
 const routes = [
     {name: 'homePage', path: '/', component: homepage},
     {name: 'calculatorPage', path: '/calculator', component: calculator},
+    {name: 'comparePage', path: '/compare', component: calculator},
     {name: 'contactPage', path: '/contact', component: contact},
     {name: 'downloadPage', path: '/download', component: download},
     {name: 'blogPage', path: '/blog', component: blog},
