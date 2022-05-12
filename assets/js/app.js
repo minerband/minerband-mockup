@@ -13,15 +13,15 @@ import article from "../vue/pages/article";
 import page from "../vue/pages/page";
 
 const routes = [
-    {path: '/', component: homepage},
-    {path: '/calculator', component: calculator},
-    {path: '/contact', component: contact},
-    {path: '/download', component: download},
-    {path: '/blog', component: blog},
+    {name: 'homePage', path: '/', component: homepage},
+    {name: 'calculatorPage', path: '/calculator', component: calculator},
+    {name: 'contactPage', path: '/contact', component: contact},
+    {name: 'downloadPage', path: '/download', component: download},
+    {name: 'blogPage', path: '/blog', component: blog},
     {name: 'singleArticle', path: '/blog/:slug', component: article},
     {name: 'singlePage', path: '/page', component: page},
-    {path: '/login', component: login},
-    {path: '/signup', component: signup},
+    {name: 'loginPage', path: '/login', component: login},
+    {name: 'signupPage', path: '/signup', component: signup},
     {path: '/:pathMatch(.*)*', component: error},
 ]
 
