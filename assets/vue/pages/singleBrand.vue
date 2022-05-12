@@ -76,7 +76,7 @@
                   </tr>
                   </thead>
                   <tbody>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
 
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
@@ -96,7 +96,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
 
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
@@ -116,7 +116,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
 
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
@@ -136,7 +136,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
 
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
@@ -156,7 +156,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
 
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
@@ -275,7 +275,7 @@
                   </tr>
                   </thead>
                   <tbody>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
                     <td class="px-6 py-4">
                       <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
                     </td>
@@ -305,7 +305,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
                     <td class="px-6 py-4">
                       <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
                     </td>
@@ -335,7 +335,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
                     <td class="px-6 py-4">
                       <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
                     </td>
@@ -365,7 +365,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
                     <td class="px-6 py-4">
                       <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
                     </td>
@@ -395,7 +395,7 @@
                       250€
                     </td>
                   </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-50 hover:bg-gray-600">
+                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
                     <td class="px-6 py-4">
                       <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
                     </td>
