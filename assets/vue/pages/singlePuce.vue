@@ -73,7 +73,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        RTX 3070
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -99,7 +99,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        RTX 3070
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -125,7 +125,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        RTX 3070
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -151,7 +151,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        RTX 3070
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -177,7 +177,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>RTX 3070</h3>
+                        RTX 3070
                       </router-link>
                     </td>
                     <td class="py-4">
@@ -486,7 +486,7 @@
                         :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                         class="hover:underline"
                     >
-                      <h3>RTX 3070</h3>
+                      RTX 3070
                     </router-link>
                   </td>
                   <td class="py-4">
@@ -512,7 +512,7 @@
                         :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                         class="hover:underline"
                     >
-                      <h3>RTX 3070</h3>
+                      RTX 3070
                     </router-link>
                   </td>
                   <td class="py-4">
@@ -538,7 +538,7 @@
                         :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                         class="hover:underline"
                     >
-                      <h3>RTX 3070</h3>
+                      RTX 3070
                     </router-link>
                   </td>
                   <td class="py-4">
@@ -564,7 +564,7 @@
                         :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                         class="hover:underline"
                     >
-                      <h3>RTX 3070</h3>
+                      RTX 3070
                     </router-link>
                   </td>
                   <td class="py-4">
@@ -590,7 +590,7 @@
                         :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                         class="hover:underline"
                     >
-                      <h3>RTX 3070</h3>
+                      RTX 3070
                     </router-link>
                   </td>
                   <td class="py-4">
