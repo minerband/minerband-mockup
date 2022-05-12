@@ -11,12 +11,16 @@ import login from "../vue/pages/login";
 import signup from "../vue/pages/signup";
 import article from "../vue/pages/article";
 import page from "../vue/pages/page";
+import brands from "../vue/pages/brands";
+import singleBrand from "../vue/pages/singleBrand";
 
 const routes = [
     {name: 'homePage', path: '/', component: homepage},
     {name: 'calculatorPage', path: '/calculator', component: calculator},
     {name: 'comparePage', path: '/compare', component: calculator},
     {name: 'contactPage', path: '/contact', component: contact},
+    {name: 'brandsPage', path: '/brands', component: brands},
+    {name: 'singleBrand', path: '/brands/:slug', component: singleBrand},
     {name: 'downloadPage', path: '/download', component: download},
     {name: 'blogPage', path: '/blog', component: blog},
     {name: 'singleArticle', path: '/blog/:slug', component: article},
