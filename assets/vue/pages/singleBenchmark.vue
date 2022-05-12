@@ -86,7 +86,7 @@
               <input class="w-full outline-none bg-transparent" type="text" placeholder="link" :value="$route.fullPath">
 
               <button class="bg-indigo-500 text-white rounded text-sm py-2 px-5 mr-2 hover:bg-indigo-600">
-                Copy
+                Copier
               </button>
             </div>
           </div>
