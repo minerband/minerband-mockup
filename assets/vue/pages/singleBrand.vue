@@ -23,8 +23,6 @@
               <div class="h-0.5 mx-auto w-full bg-blue-600"></div>
             </div>
             <div>
-              <p><span class="font-bold">Constructeur: </span>Nvidia</p>
-              <p><span class="font-bold">Date de création: </span>12 avril 2021</p>
               <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
               <p><span class="font-bold">Nombre de benchmarks: </span>1.021.360</p>
               <p><span class="font-bold">Nombre de cartes graphiques: </span>530</p>
