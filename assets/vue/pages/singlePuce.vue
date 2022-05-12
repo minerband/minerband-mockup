@@ -21,7 +21,13 @@
               <div class="h-0.5 mx-auto w-full bg-lime-600"></div>
             </div>
             <div>
-              <p><span class="font-bold">Constructeur: </span>Nvidia</p>
+              <p><span class="font-bold">Constructeur: </span>
+                <router-link
+                    :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}"
+                    class="hover:underline"
+                >Nvidia
+                </router-link>
+              </p>
               <p><span class="font-bold">Date de création: </span>12 avril 2021</p>
               <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
               <p><span class="font-bold">Nombre de benchmarks: </span>1.021.360</p>
