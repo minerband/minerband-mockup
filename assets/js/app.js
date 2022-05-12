@@ -23,6 +23,7 @@ const routes = [
     {name: 'contactPage', path: '/contact', component: contact},
     {name: 'brandsPage', path: '/brand', component: brands},
     {name: 'singleBrand', path: '/brand/:slug', component: singleBrand},
+    {name: 'singleConstructor', path: '/constructor/:slug', component: singleBrand},
     {name: 'singlePuce', path: '/puce/:slug', component: singlePuce},
     {name: 'singleComponent', path: '/component/:slug', component: singleComponent},
     {name: 'singleBenchmark', path: '/benchmark/:id', component: singleBrand},
