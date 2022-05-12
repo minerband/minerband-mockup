@@ -29,6 +29,7 @@ const routes = [
     {name: 'singleConstructor', path: '/constructor/:slug', component: singleConstructor},
     {name: 'singlePuce', path: '/puce/:slug', component: singlePuce},
     {name: 'singleComponent', path: '/component/:slug', component: singleComponent},
+    {path: '/benchmark', redirect: {name: 'downloadPage'}},
     {name: 'singleBenchmark', path: '/benchmark/:id', component: singleBrand},
     {name: 'downloadPage', path: '/download', component: download},
     {name: 'blogPage', path: '/blog', component: blog},
