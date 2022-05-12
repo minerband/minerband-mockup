@@ -66,8 +66,11 @@ Encore
     //.enableSassLoader()
 
     .enableVueLoader()
-    .enablePostCssLoader()
-
+    .enablePostCssLoader((options) => {
+        options.postcssOptions = {
+            config: './postcss.config.js'
+        }
+    })
     .addAliases({
         '@': path.resolve(__dirname, 'assets'),
     })
