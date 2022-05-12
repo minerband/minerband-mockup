@@ -58,12 +58,7 @@
                 <p class="text-3xl font-bold">Ezil</p>
               </div>
             </div>
-          </div>
 
-          <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
-            <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-              Cartes graphiques
-            </h2>
             <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
 
             <div class="relative space-y-4">
