@@ -1,6 +1,8 @@
 module.exports = {
-    purge: [],
-    darkMode: false, // or 'media' or 'class'
+    content: [
+        'templates/**/*.html.twig',
+        'assets/vue/**/*.vue',
+    ],
     theme: {
         extend: {
             colors: {
