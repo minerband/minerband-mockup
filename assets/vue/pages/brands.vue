@@ -16,35 +16,35 @@
 
       <div class="w-full grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mx-auto">
         <router-link :to="{name: 'singleBrand', params: {slug: 'nvidia'}}"
-                     class="border border-gray-300 rounded-xl p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
+                     class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
           <img src="@/images/Nvidia_(logo).svg.png" alt="" class="rounded-xl">
           <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
             Nvidia
           </h2>
         </router-link>
         <router-link :to="{name: 'singleBrand', params: {slug: 'amd'}}"
-                     class="border border-gray-300 rounded-xl p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
+                     class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
           <img src="@/images/AMD_Logo.svg.png" alt="" class="rounded-xl">
           <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
             AMD
           </h2>
         </router-link>
         <router-link :to="{name: 'singleBrand', params: {slug: 'ati'}}"
-                     class="border border-gray-300 rounded-xl p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
+                     class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
           <img src="@/images/1280px-ATI-Logo.svg.png" alt="" class="rounded-xl">
           <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
             ATI Technologies
           </h2>
         </router-link>
         <router-link :to="{name: 'singleBrand', params: {slug: 'intel'}}"
-                     class="border border-gray-300 rounded-xl p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
+                     class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
           <img src="@/images/Intel_logo_(2020,_dark_blue).svg.png" alt="" class="rounded-xl">
           <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
             Intel
           </h2>
         </router-link>
         <router-link :to="{name: 'singleBrand', params: {slug: 'qualcomm'}}"
-                     class="border border-gray-300 rounded-xl p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
+                     class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
           <img src="@/images/langfr-1920px-Qualcomm-Logo.svg.png" alt="" class="rounded-xl">
           <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
             Qualcomm
