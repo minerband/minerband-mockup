@@ -96,7 +96,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -104,7 +104,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -130,7 +130,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -138,7 +138,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -164,7 +164,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -172,7 +172,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -198,7 +198,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -206,7 +206,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -232,7 +232,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -240,7 +240,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -266,7 +266,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -274,7 +274,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -300,7 +300,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -308,7 +308,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -334,7 +334,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -342,7 +342,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -368,7 +368,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -376,7 +376,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
@@ -402,7 +402,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <p>Gigabyte GTX 1660 SUPER Windforce 3Go</p>
+                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
                       </router-link>
                     </th>
                     <td class="px-4 py-4">
@@ -410,7 +410,7 @@
                           :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                           class="hover:underline"
                       >
-                        <h3>GTX 1660</h3>
+                        GTX 1660
                       </router-link>
                     </td>
                   </tr>
