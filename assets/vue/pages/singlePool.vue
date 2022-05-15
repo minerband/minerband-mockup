@@ -18,20 +18,20 @@
       <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-4">
         <div class="md:space-y-4">
           <div class="rounded-xl p-8 space-y-4 bg-slate-900">
-            <img src="@/images/langfr-1920px-Gigabyte_Technology_logo_20080107.svg.png" alt="" class="rounded-xl">
+            <img src="@/images/nanopool.png" alt="" class="rounded-xl">
             <div class="w-full py-2">
-              <div class="h-0.5 mx-auto w-full bg-blue-600"></div>
+              <div class="h-0.5 mx-auto w-full bg-orange-600"></div>
             </div>
             <div>
+              <p><span class="font-bold">Date de création: </span>2016</p>
               <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
-              <p><span class="font-bold">Nombre de benchmarks: </span>1.021.360</p>
-              <p><span class="font-bold">Nombre de cartes graphiques: </span>530</p>
+              <p><span class="font-bold">Nombre de benchmarks: </span>1.523</p>
             </div>
           </div>
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900 hidden md:block">
             <div class="space-y-4">
               <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-                Derniers benchmarks avec une carte graphique de chez Gigabyte
+                Derniers benchmarks avec la pool {{ $route.params.slug }}
               </h2>
               <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
             </div>
