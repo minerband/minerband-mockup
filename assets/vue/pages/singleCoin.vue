@@ -43,7 +43,7 @@
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900 hidden md:block">
             <div class="space-y-4">
               <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-                Derniers benchmarks avec la pool {{ $route.params.slug }}
+                Derniers benchmarks de minage d'{{ $route.params.slug }}
               </h2>
               <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
             </div>
@@ -275,7 +275,7 @@
         <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900 block md:hidden">
           <div class="space-y-4">
             <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-              Derniers benchmarks avec la pool {{ $route.params.slug }}
+              Derniers benchmarks de minage d'{{ $route.params.slug }}
             </h2>
             <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
           </div>
