@@ -193,7 +193,7 @@
         <div class="md:col-span-3 space-y-4">
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
             <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-              Cartes graphiques de chez {{ $route.params.slug }}
+              Les coins minables chez {{ $route.params.slug }}
             </h2>
             <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
 
@@ -210,29 +210,20 @@
                 <label for="table-search-carte" class="sr-only">Search</label>
                 <input type="text" id="table-search-carte"
                        class="border text-sm focus:outline-none rounded-lg block w-full pl-10 p-2.5 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                       :placeholder="`Rechercher parmi les cartes graphiques de chez ${$route.params.slug}`">
+                       :placeholder="`Rechercher parmi les coins minables chez ${$route.params.slug}`">
               </div>
               <div class="overflow-x-auto relative rounded-lg">
                 <table class="table-auto w-full text-sm text-left text-gray-400">
                   <thead class="text-xs uppercase bg-gray-700 text-gray-400">
                   <tr>
                     <th scope="col" class="px-6 py-3">
-                      Image de référence
+                      Coin
                     </th>
                     <th scope="col" class="px-6 py-3">
-                      Carte graphique
+                      Récompense
                     </th>
                     <th scope="col" class="px-6 py-3">
-                      Hash moyen
-                    </th>
-                    <th scope="col" class="px-6 py-3">
-                      Puce
-                    </th>
-                    <th scope="col" class="px-6 py-3">
-                      Date de sortie
-                    </th>
-                    <th scope="col" class="px-6 py-3">
-                      Prix
+                      Frais
                     </th>
                   </tr>
                   </thead>
