@@ -236,25 +236,14 @@
                           :to="{name: 'singleCoin', params: {slug: 'eth'}}"
                           class="hover:underline"
                       >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
+                        <h3>ETH</h3>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        GTX 1660 SUPER
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
+                      PPLNS
                     </td>
                     <td class="px-6 py-4">
-                      250€
+                      1%
                     </td>
                   </tr>
                   </tbody>
