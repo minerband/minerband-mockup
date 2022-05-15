@@ -228,7 +228,7 @@
                   </tr>
                   </thead>
                   <tbody>
-                  <tr v-for="(index, n) in 10"
+                  <tr v-for="(index, n) in 3"
                       :key="n"
                       class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
