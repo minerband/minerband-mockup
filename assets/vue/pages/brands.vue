@@ -29,25 +29,11 @@
             AMD
           </h2>
         </router-link>
-        <router-link :to="{name: 'singleBrand', params: {slug: 'ati'}}"
+        <router-link :to="{name: 'singleBrand', params: {slug: 'gigabyte'}}"
                      class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
-          <img src="@/images/1280px-ATI-Logo.svg.png" alt="" class="rounded-xl">
+          <img src="@/images/langfr-1920px-Gigabyte_Technology_logo_20080107.svg.png" alt="" class="rounded-xl">
           <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
-            ATI Technologies
-          </h2>
-        </router-link>
-        <router-link :to="{name: 'singleBrand', params: {slug: 'intel'}}"
-                     class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
-          <img src="@/images/Intel_logo_(2020,_dark_blue).svg.png" alt="" class="rounded-xl">
-          <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
-            Intel
-          </h2>
-        </router-link>
-        <router-link :to="{name: 'singleBrand', params: {slug: 'qualcomm'}}"
-                     class="border border-gray-300 rounded-xl p-4 md:p-8 space-y-4 hover:bg-white hover:bg-opacity-20 duration-100 cursor-pointer">
-          <img src="@/images/langfr-1920px-Qualcomm-Logo.svg.png" alt="" class="rounded-xl">
-          <h2 class="text-white capitalize text-center w-full text-xl md:text-2xl font-bold leading-tight">
-            Qualcomm
+            Gigabyte
           </h2>
         </router-link>
       </div>
