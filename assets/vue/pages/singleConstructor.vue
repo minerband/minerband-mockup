@@ -542,7 +542,7 @@
           </div>
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
             <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-              Cartes graphiques de {{ $route.params.slug }}
+              Cartes graphiques avec un puce {{ $route.params.slug }}
             </h2>
             <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
 
