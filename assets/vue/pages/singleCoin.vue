@@ -205,7 +205,7 @@
         <div class="md:col-span-3 space-y-4">
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
             <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-              Les coins minables chez {{ $route.params.slug }}
+              Pools de minage d'Ethereum
             </h2>
             <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
 
@@ -222,17 +222,20 @@
                 <label for="table-search-carte" class="sr-only">Search</label>
                 <input type="text" id="table-search-carte"
                        class="border text-sm focus:outline-none rounded-lg block w-full pl-10 p-2.5 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                       :placeholder="`Rechercher parmi les coins minables chez ${$route.params.slug}`">
+                       :placeholder="`Rechercher parmi les pools de minage d'Ethereum`">
               </div>
               <div class="overflow-x-auto relative rounded-lg">
                 <table class="table-auto w-full text-sm text-left text-gray-400">
                   <thead class="text-xs uppercase bg-gray-700 text-gray-400">
                   <tr>
                     <th scope="col" class="px-6 py-3">
-                      Coin
+                      Pool
                     </th>
                     <th scope="col" class="px-6 py-3">
-                      Récompense
+                      Date de création
+                    </th>
+                    <th scope="col" class="px-6 py-3">
+                      Récompenses
                     </th>
                     <th scope="col" class="px-6 py-3">
                       Frais
@@ -240,22 +243,27 @@
                   </tr>
                   </thead>
                   <tbody>
-                  <tr v-for="(index, n) in 3"
+                  <tr
+                      v-for="(index, n) in 25"
                       :key="n"
-                      class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+                      class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600"
+                  >
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singleCoin', params: {slug: 'eth'}}"
+                          :to="{name: 'singlePool', params: {slug: 'nanopool'}}"
                           class="hover:underline"
                       >
-                        <h3>ETH</h3>
+                        <h3>Nanopool</h3>
                       </router-link>
                     </th>
                     <td class="px-6 py-4">
-                      PPLNS
+                      2015
                     </td>
                     <td class="px-6 py-4">
-                      1%
+                      PPLNS, PPS+, PPS
+                    </td>
+                    <td class="px-6 py-4">
+                      1% - 2%
                     </td>
                   </tr>
                   </tbody>
