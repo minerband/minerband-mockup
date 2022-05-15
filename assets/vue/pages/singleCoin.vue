@@ -25,9 +25,17 @@
             <div>
               <p><span class="font-bold">Date de création: </span>2014</p>
               <p><span class="font-bold">Algorithms: </span>
-                <router-link to="">Ethash</router-link>
+                <router-link
+                    :to="{name: 'singleAlgorithm', params: {slug: 'ethash'}}"
+                    class="hover:underline"
+                >Ethash
+                </router-link>
                 ,
-                <router-link to="">Blake</router-link>
+                <router-link
+                    :to="{name: 'singleAlgorithm', params: {slug: 'blake'}}"
+                    class="hover:underline"
+                >Blake
+                </router-link>
               </p>
               <p><span class="font-bold">Nombre de benchmarks: </span>1.523</p>
             </div>
