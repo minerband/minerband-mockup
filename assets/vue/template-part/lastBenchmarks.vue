@@ -12,6 +12,9 @@
               Carte graphique
             </th>
             <th scope="col" class="py-3">
+              Marque
+            </th>
+            <th scope="col" class="py-3">
               Puce
             </th>
             <th scope="col" class="py-3">
@@ -39,6 +42,14 @@
                   class="hover:underline"
               >
                 <h3>Gigabyte RTX 3070 Windforce 8Go</h3>
+              </router-link>
+            </td>
+            <td class="py-4">
+              <router-link
+                  :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
+                  class="hover:underline"
+              >
+                <h3>Gigabyte</h3>
               </router-link>
             </td>
             <td class="py-4">
