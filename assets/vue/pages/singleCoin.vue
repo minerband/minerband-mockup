@@ -18,13 +18,17 @@
       <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-4">
         <div class="md:space-y-4">
           <div class="rounded-xl p-8 space-y-4 bg-slate-900">
-            <img src="@/images/nanopool.png" alt="" class="rounded-xl">
+            <img src="@/images/eth.png" alt="" class="w-full rounded-xl">
             <div class="w-full py-2">
-              <div class="h-0.5 mx-auto w-full bg-orange-600"></div>
+              <div class="h-0.5 mx-auto w-full bg-blue-500"></div>
             </div>
             <div>
-              <p><span class="font-bold">Date de création: </span>2016</p>
-              <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
+              <p><span class="font-bold">Date de création: </span>2014</p>
+              <p><span class="font-bold">Algorithms: </span>
+                <router-link to="">Ethash</router-link>
+                ,
+                <router-link to="">Blake</router-link>
+              </p>
               <p><span class="font-bold">Nombre de benchmarks: </span>1.523</p>
             </div>
           </div>
