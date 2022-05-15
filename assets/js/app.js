@@ -22,6 +22,7 @@ import component from "../vue/pages/component";
 import singleBenchmark from "../vue/pages/singleBenchmark";
 import pool from "../vue/pages/pool";
 import singlePool from "../vue/pages/singlePool";
+import singleCoin from "../vue/pages/singleCoin";
 
 const routes = [
     {name: 'homePage', path: '/', component: homepage},
@@ -41,7 +42,7 @@ const routes = [
     {name: 'poolPage', path: '/pools', component: pool},
     {name: 'singlePool', path: '/pools/:slug', component: singlePool},
     {name: 'coinPage', path: '/coins', component: pool},
-    {name: 'singleCoin', path: '/coins/:slug', component: singlePool},
+    {name: 'singleCoin', path: '/coins/:slug', component: singleCoin},
     {name: 'downloadPage', path: '/download', component: download},
     {name: 'blogPage', path: '/blog', component: blog},
     {name: 'singleArticle', path: '/blog/:slug', component: article},
