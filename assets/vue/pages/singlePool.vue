@@ -228,133 +228,12 @@
                   </tr>
                   </thead>
                   <tbody>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
+                  <tr v-for="(index, n) in 10"
+                      :key="n"
+                      class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
                     <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                       <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        GTX 1660 SUPER
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        GTX 1660 SUPER
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        GTX 1660 SUPER
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
-                          class="hover:underline"
-                      >
-                        <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17MH/s
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singlePuce', params: {slug: 'gtx-1660s'}}"
-                          class="hover:underline"
-                      >
-                        GTX 1660 SUPER
-                      </router-link>
-                    </th>
-                    <td class="px-6 py-4">
-                      17 avril 2021
-                    </td>
-                    <td class="px-6 py-4">
-                      250€
-                    </td>
-                  </tr>
-                  <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
-                    <td class="px-6 py-4">
-                      <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="h-16 w-16">
-                    </td>
-                    <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                      <router-link
-                          :to="{name: 'singleComponent', params: {slug: 'gigabyte-gtx-1660s-windforce-3go'}}"
+                          :to="{name: 'singleCoin', params: {slug: 'eth'}}"
                           class="hover:underline"
                       >
                         <h3>Gigabyte GTX 1660 SUPER Windforce 3Go</h3>
@@ -381,54 +260,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <nav aria-label="Page navigation example" class="flex justify-center">
-                <ul class="inline-flex items-center -space-x-px">
-                  <li>
-                    <a href="#"
-                       class="rounded-l-lg block py-2 px-3 leading-tight border bg-gray-800 border-gray-700 text-gray-400 hover:bg-gray-700 hover:text-white">
-                      <span class="sr-only">Previous</span>
-                      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-                        <path fill-rule="evenodd"
-                              d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"
-                              clip-rule="evenodd"></path>
-                      </svg>
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#"
-                       class="z-10 py-2 px-3 leading-tight border hover:bg-blue-100 hover:text-blue-700 border-gray-700 bg-gray-700 text-white">1</a>
-                  </li>
-                  <li>
-                    <a href="#"
-                       class="py-2 px-3 leading-tight border bg-gray-800 border-gray-700 text-gray-400 hover:bg-gray-700 hover:text-white">2</a>
-                  </li>
-                  <li>
-                    <a href="#" aria-current="page"
-                       class="py-2 px-3 leading-tight border bg-gray-800 border-gray-700 text-gray-400 hover:bg-gray-700 hover:text-white">3</a>
-                  </li>
-                  <li>
-                    <a href="#"
-                       class="py-2 px-3 leading-tight border bg-gray-800 border-gray-700 text-gray-400 hover:bg-gray-700 hover:text-white">4</a>
-                  </li>
-                  <li>
-                    <a href="#"
-                       class="py-2 px-3 leading-tight border bg-gray-800 border-gray-700 text-gray-400 hover:bg-gray-700 hover:text-white">5</a>
-                  </li>
-                  <li>
-                    <a href="#"
-                       class="rounded-r-lg block py-2 px-3 leading-tight border bg-gray-800 border-gray-700 text-gray-400 hover:bg-gray-700 hover:text-white">
-                      <span class="sr-only">Next</span>
-                      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-                        <path fill-rule="evenodd"
-                              d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
-                              clip-rule="evenodd"></path>
-                      </svg>
-                    </a>
-                  </li>
-                </ul>
-              </nav>
-
             </div>
           </div>
         </div>
