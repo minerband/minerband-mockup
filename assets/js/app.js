@@ -43,6 +43,8 @@ const routes = [
     {name: 'singlePool', path: '/pools/:slug', component: singlePool},
     {name: 'coinPage', path: '/coins', component: pool},
     {name: 'singleCoin', path: '/coins/:slug', component: singleCoin},
+    {name: 'algorithmPage', path: '/algorithms', component: pool},
+    {name: 'singleAlgorithm', path: '/algorithms/:slug', component: singleCoin},
     {name: 'downloadPage', path: '/download', component: download},
     {name: 'blogPage', path: '/blog', component: blog},
     {name: 'singleArticle', path: '/blog/:slug', component: article},
