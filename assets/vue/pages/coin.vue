@@ -311,7 +311,7 @@
         <div class="md:col-span-3 space-y-4">
           <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
             <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
-              Pools de minage
+              Coins exploitables
             </h2>
             <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
 
@@ -328,14 +328,14 @@
                 <label for="table-search-carte" class="sr-only">Search</label>
                 <input type="text" id="table-search-carte"
                        class="border text-sm focus:outline-none rounded-lg block w-full pl-10 p-2.5 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                       :placeholder="`Rechercher parmi les pools de minage`">
+                       :placeholder="`Rechercher parmi les coins exploitables`">
               </div>
               <div class="overflow-x-auto relative rounded-lg">
                 <table class="table-auto w-full text-sm text-left text-gray-400">
                   <thead class="text-xs uppercase bg-gray-700 text-gray-400">
                   <tr>
                     <th scope="col" class="px-6 py-3">
-                      Pool
+                      Coin
                     </th>
                     <th scope="col" class="px-6 py-3">
                       Date de création
