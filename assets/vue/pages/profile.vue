@@ -19,7 +19,8 @@
       <div class="w-full grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-4">
         <div class="col-span-1">
           <div class="rounded-xl bg-slate-900 p-4 space-y-4">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Default_pfp.jpg" alt="" class="rounded-full w-full">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Default_pfp.jpg" alt=""
+                 class="rounded-full w-full">
             <p class="text-center text-xl md:text-2xl font-bold leading-tight">Gumbraise</p>
             <p class="text-center text-md">Je suis développeur web mais aussi très passionné de cryptomonnaies. C'est
               d'ailleurs moi le créateur de ce merveilleux site !</p>
