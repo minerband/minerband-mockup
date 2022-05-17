@@ -29,6 +29,7 @@
             </div>
             <div>
               <p><span class="font-bold">Membre depuis le: </span>3 avril 2017</p>
+              <p><span class="font-bold">Dernière connexion le: </span>19 mai 2022</p>
               <p><span class="font-bold">Nombre de benchmarks: </span>56</p>
             </div>
           </div>
