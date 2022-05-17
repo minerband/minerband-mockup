@@ -1,5 +1,5 @@
 <template>
-  <div class="rounded-xl px-4 md:p-8 space-y-4">
+  <div class="rounded-xl space-y-4">
     <div class="relative space-y-4">
       <div class="overflow-x-auto relative">
         <table class="table-auto w-full text-sm text-left text-gray-400">
