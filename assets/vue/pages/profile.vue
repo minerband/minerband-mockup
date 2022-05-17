@@ -34,10 +34,17 @@
             </div>
           </div>
         </div>
-        <last-benchmarks
-            class="md:col-span-3"
-            :benchmarks="10"
-        />
+        <div class="px-4 md:px-8 space-y-4 md:col-span-3">
+          <div class="space-y-4">
+            <h2 class="text-white capitalize w-full text-xl md:text-2xl font-bold leading-tight">
+              Derniers benchmarks de {{ $route.params.username }}
+            </h2>
+            <div class="h-0.5 mx-auto w-full bg-slate-700"></div>
+          </div>
+          <last-benchmarks
+              :benchmarks="10"
+          />
+        </div>
       </div>
     </div>
   </div>
