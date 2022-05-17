@@ -34,7 +34,7 @@
         </div>
         <last-benchmarks
             class="md:col-span-3"
-            :benchmarks="5"
+            :benchmarks="10"
         />
       </div>
     </div>
