@@ -23,7 +23,7 @@
           </div>
           <div class="hidden md:block md:ml-6">
             <div class="flex space-x-4 text-sm">
-              <router-link v-for="item in navigation" :key="item.name" :to="item.href"
+              <router-link v-for="item in navigation" :key="item.name" :to="{name: item.href}"
                  :class="[item.current ? 'text-white border-b-2 border-blue-400 font-gilroy-bold' : 'text-gray-300 transition duration-200 hover:border-b-2 hover:text-white', 'px-3 py-2 font-medium']"
                  :aria-current="item.current ? 'page' : undefined">{{ item.name }}</router-link>
             </div>
@@ -69,9 +69,9 @@ import {Disclosure, DisclosureButton, DisclosurePanel, Menu, MenuButton, MenuIte
 import {BellIcon, MenuIcon, XIcon} from '@heroicons/vue/outline'
 
 const navigation = [
-  {name: 'Calculateur de hash', href: 'calculator', current: true},
-  {name: 'Comparateur de matériel', href: 'compare', current: false},
-  {name: 'Blog', href: 'blog', current: false},
+  {name: 'Calculateur de hash', href: 'calculatorPage', current: true},
+  {name: 'Comparateur de matériel', href: 'comparePage', current: false},
+  {name: 'Blog', href: 'blogPage', current: false},
 ]
 
 export default {
