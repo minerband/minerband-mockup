@@ -75,7 +75,11 @@
               </tr>
               </thead>
               <tbody>
-              <tr class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600">
+              <tr
+                  class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600"
+                  v-for="(index, n) in 10"
+                  :key="n"
+              >
                 <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
                   <router-link
                       :to="{name: 'singleCoin', params: {slug: 'eth'}}"
