@@ -20,10 +20,10 @@
                 <router-link to="/">Pricing</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/">Fonctionalités</router-link>
+                <router-link to="/">Fonctionnalités</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/">Connexion/Inscription</router-link>
+                <router-link :to="{name:'signupPage'}">Connexion/Inscription</router-link>
               </li>
               <li class="mb-2">
                 <router-link to="/">Status des serveurs</router-link>
