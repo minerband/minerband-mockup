@@ -94,14 +94,6 @@
                   </router-link>
                   )
                 </p>
-                <p><span class="font-bold">Date de création: </span>17 avril 2021</p>
-                <p><span class="font-bold">Fréquence OC/Base: </span>2500MHz/1900MHz</p>
-                <p><span class="font-bold">Bande passante: </span>360Go/s</p>
-                <p><span class="font-bold">Interface mémoire: </span>192 bit(s)</p>
-                <p><span class="font-bold">Consommation: </span>125 W</p>
-                <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
-                <p><span class="font-bold">Nombre de benchmarks: </span>1.021.360</p>
-                <p><span class="font-bold">Prix: </span>250€</p>
               </div>
             </div>
           </div>
