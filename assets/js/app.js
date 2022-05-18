@@ -31,6 +31,8 @@ const routes = [
     {name: 'homePage', path: '/', component: homepage},
     {name: 'calculatorPage', path: '/calculator', component: calculator},
     {name: 'comparePage', path: '/compare', component: compare},
+    {name: 'comparePageVSwithout2', path: '/compare/:gpu1-vs-', component: compare},
+    {name: 'comparePageVS', path: '/compare/:gpu1-vs-:gpu2', component: compare},
     {name: 'profilePage', path: '/profile/:username', component: profile},
     {name: 'contactPage', path: '/contact', component: contact},
     {name: 'brandsPage', path: '/brands', component: brands},
