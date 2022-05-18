@@ -37,13 +37,13 @@
             <h4 class="text-lg font-gilroy-bold tracking-wider text-gray-500 mb-4 sm:mb-6">Fonctionnalités</h4>
             <ul class="list-none footer-links border-b border-solid border-transparent font-light text-gray-300">
               <li class="mb-2">
-                <router-link to="/">Calculatrice hash</router-link>
+                <router-link :to="{name:'calculatorPage'}">Calculatrice hash</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/">Comparaison hash</router-link>
+                <router-link :to="{name:'comparePage'}">Comparaison de matériel</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/">Actualités</router-link>
+                <router-link :to="{name:'blogPage'}">Actualités</router-link>
               </li>
             </ul>
           </div>
