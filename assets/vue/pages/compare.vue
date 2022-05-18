@@ -24,11 +24,11 @@
               <select
                   class="border text-sm focus:outline-none rounded-lg block p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white w-full"
                   name="gpu1" id="gpu1">
-                <option value="aaa">Gigabyte RTX 3070 Windforce 8Go</option>
-                <option value="bbb">Nvidia FE 1660S</option>
-                <option value="ccc">Nvidia FE 4070</option>
-                <option value="ddd">MSI GTX 970</option>
-                <option value="eee">ATI Technologies F400 256Mo</option>
+                <option value="gigabyte-rtx-3070-windforce-8go">Gigabyte RTX 3070 Windforce 8Go</option>
+                <option value="nvidia-fe-1660s">Nvidia FE 1660S</option>
+                <option value="nvidia-fe-4070">Nvidia FE 4070</option>
+                <option value="msi-gtx-970">MSI GTX 970</option>
+                <option value="ati-technologies-f400-256mo">ATI Technologies F400 256Mo</option>
               </select>
               <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="rounded-xl w-1/2 mx-auto">
               <div class="w-full py-2">
@@ -64,11 +64,11 @@
               <select
                   class="border text-sm focus:outline-none rounded-lg block p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white w-full"
                   name="gpu2" id="gpu2">
-                <option value="aaa">Gigabyte RTX 3070 Windforce 8Go</option>
-                <option value="bbb">Nvidia FE 1660S</option>
-                <option value="ccc">Nvidia FE 4070</option>
-                <option value="ddd">MSI GTX 970</option>
-                <option value="eee">ATI Technologies F400 256Mo</option>
+                <option value="gigabyte-rtx-3070-windforce-8go">Gigabyte RTX 3070 Windforce 8Go</option>
+                <option value="nvidia-fe-1660s">Nvidia FE 1660S</option>
+                <option value="nvidia-fe-4070">Nvidia FE 4070</option>
+                <option value="msi-gtx-970">MSI GTX 970</option>
+                <option value="ati-technologies-f400-256mo">ATI Technologies F400 256Mo</option>
               </select>
               <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="rounded-xl w-1/2 mx-auto">
               <div class="w-full py-2">
