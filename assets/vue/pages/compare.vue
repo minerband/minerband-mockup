@@ -23,7 +23,10 @@
               </h2>
               <select
                   class="border text-sm focus:outline-none rounded-lg block p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white w-full"
-                  name="gpu1" id="gpu1">
+                  name="gpu1" id="gpu1"
+                  v-model="gpu1"
+                  @change="gpuChange('gpu1')"
+              >
                 <option value="gigabyte-rtx-3070-windforce-8go">Gigabyte RTX 3070 Windforce 8Go</option>
                 <option value="nvidia-fe-1660s">Nvidia FE 1660S</option>
                 <option value="nvidia-fe-4070">Nvidia FE 4070</option>
@@ -63,7 +66,10 @@
               </h2>
               <select
                   class="border text-sm focus:outline-none rounded-lg block p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white w-full"
-                  name="gpu2" id="gpu2">
+                  name="gpu2" id="gpu2"
+                  v-model="gpu2"
+                  @change="gpuChange('gpu2')"
+              >
                 <option value="gigabyte-rtx-3070-windforce-8go">Gigabyte RTX 3070 Windforce 8Go</option>
                 <option value="nvidia-fe-1660s">Nvidia FE 1660S</option>
                 <option value="nvidia-fe-4070">Nvidia FE 4070</option>
@@ -121,7 +127,8 @@
             >
               <td class="p-4 space-y-4">
                 <p>14 MH/s</p>
-                <div class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                <div
+                    class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
                   <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+21%</p>
                   <div class="bg-green-600 h-full rounded-lg " style="width: 21%"></div>
                 </div>
@@ -145,7 +152,8 @@
               </td>
               <td class="p-4 space-y-4">
                 <p>274 kH/s</p>
-                <div class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                <div
+                    class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
                   <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+21%</p>
                   <div class="bg-green-600 h-full rounded-lg " style="width: 21%"></div>
                 </div>
@@ -161,7 +169,26 @@
 
 <script>
 export default {
-  name: "compare"
+  name: "compare",
+  data() {
+    return {
+      gpu1: this.$route.params.gpu1 ? this.$route.params.gpu1 : null,
+      gpu2: this.$route.params.gpu2 ? this.$route.params.gpu2 : null,
+    }
+  },
+  methods: {
+    gpuChange(gpuType) {
+      if (gpuType === "gpu1") {
+        this.$router.push({name: 'comparePageVSwithout2', params: {'gpu1': this.gpu1}})
+      } else if (gpuType === "gpu2" && this.gpu1 === null) {
+        this.gpu1 = this.gpu2
+        this.gpu2 = null
+        this.$router.push({name: 'comparePageVSwithout2', params: {'gpu1': this.gpu1}})
+      } else if (gpuType === "gpu2" && this.gpu1 !== null) {
+        this.$router.push({name: 'comparePageVS', params: {'gpu1': this.$route.params.gpu1, 'gpu2': this.gpu2}})
+      }
+    }
+  }
 }
 </script>
 
