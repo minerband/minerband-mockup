@@ -49,7 +49,7 @@
                   :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                   class="hover:underline"
               >
-                <h3>Gigabyte</h3>
+                <p>Gigabyte</p>
               </router-link>
             </td>
             <td class="p-4">
@@ -57,7 +57,7 @@
                   :to="{name: 'singleBenchmark', params: {id: '2k54Sld5'}}"
                   class="hover:underline"
               >
-                <h3>RTX 3070</h3>
+                <p>RTX 3070</p>
               </router-link>
             </td>
             <td class="p-4">
