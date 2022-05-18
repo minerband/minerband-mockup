@@ -130,7 +130,7 @@
                 <div
                     class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
                   <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+21%</p>
-                  <div class="bg-green-600 h-full rounded-lg " style="width: 21%"></div>
+                  <div class="bg-green-600 h-full rounded-lg" style="width: 21%"></div>
                 </div>
 
               </td>
@@ -142,25 +142,123 @@
                 <div class="h-4 relative"></div>
               </td>
             </tr>
+
             <tr
                 class="border-y border-gray-700 hover:bg-slate-900"
             >
-              <td class="p-4">
-                <p>14 MH/s</p>
+              <td class="p-4 space-y-4">
+                <p>1900 MHz</p>
                 <div class="h-4 relative"></div>
               </td>
               <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
-                <p>Hash moyen</p>
+                <p>Fréquence OC</p>
               </td>
               <td class="p-4 space-y-4">
-                <p>274 kH/s</p>
+                <p>2500 MHz</p>
                 <div
                     class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
-                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+21%</p>
-                  <div class="bg-green-600 h-full rounded-lg " style="width: 21%"></div>
+                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+50%</p>
+                  <div class="bg-green-600 h-full rounded-lg" style="width: 50%"></div>
                 </div>
               </td>
             </tr>
+
+            <tr
+                class="border-y border-gray-700 hover:bg-slate-900"
+            >
+              <td class="p-4 space-y-4">
+                <p>1400 MHz</p>
+                <div class="h-4 relative"></div>
+              </td>
+              <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
+                <p>Fréquence Base</p>
+              </td>
+              <td class="p-4 space-y-4">
+                <p>2200 MHz</p>
+                <div
+                    class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+14%</p>
+                  <div class="bg-green-600 h-full rounded-lg" style="width: 14%"></div>
+                </div>
+              </td>
+            </tr>
+
+            <tr
+                class="border-y border-gray-700 hover:bg-slate-900"
+            >
+              <td class="p-4 space-y-4">
+                <p>360 Go/s</p>
+                <div
+                    class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+221%</p>
+                  <div class="bg-green-600 h-full rounded-lg" style="width: 221%; max-width: 100%"></div>
+                </div>
+              </td>
+              <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
+                <p>Bande passante</p>
+              </td>
+              <td class="p-4 space-y-4">
+                <p>20 Go/s</p>
+                <div class="h-4 relative"></div>
+              </td>
+            </tr>
+
+            <tr
+                class="border-y border-gray-700 hover:bg-slate-900"
+            >
+              <td class="p-4 space-y-4">
+                <p>192 bit(s)</p>
+                <div class="h-4 relative"></div>
+              </td>
+              <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
+                <p>Interface mémoire</p>
+              </td>
+              <td class="p-4 space-y-4">
+                <p>192 bit(s)</p>
+                <div class="h-4 relative"></div>
+              </td>
+            </tr>
+
+            <tr
+                class="border-y border-gray-700 hover:bg-slate-900"
+            >
+              <td class="p-4 space-y-4">
+                <p>125 W</p>
+                <div
+                    class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">-37%</p>
+                  <div class="bg-green-600 h-full rounded-lg" style="width: 37%; max-width: 100%"></div>
+                </div>
+              </td>
+              <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
+                <p>Consommation</p>
+              </td>
+              <td class="p-4 space-y-4">
+                <p>156 W</p>
+                <div class="h-4 relative"></div>
+              </td>
+            </tr>
+
+            <tr
+                class="border-y border-gray-700 hover:bg-slate-900"
+            >
+              <td class="p-4 space-y-4">
+                <p>105€</p>
+                <div
+                    class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">-69%</p>
+                  <div class="bg-green-600 h-full rounded-lg" style="width: 69%; max-width: 100%"></div>
+                </div>
+              </td>
+              <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
+                <p>Prix</p>
+              </td>
+              <td class="p-4 space-y-4">
+                <p>250 €</p>
+                <div class="h-4 relative"></div>
+              </td>
+            </tr>
+
             </tbody>
           </table>
         </div>
