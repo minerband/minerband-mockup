@@ -101,34 +101,54 @@
           </div>
         </div>
         <div class="overflow-x-auto relative">
-          <table class="table-auto w-full text-sm text-left text-gray-400">
-            <thead class="text-xs uppercase text-gray-400 border-b border-gray-800">
+          <table class="table-fixed w-full text-sm text-left text-gray-400 text-center">
+            <thead>
             <tr>
-              <th scope="col" class="p-3">
+              <th scope="col" class="p-3 w-1/2 md:w-2/5">
 
               </th>
-              <th scope="col" class="p-3">
+              <th scope="col" class="p-3 w-1/5 hidden md:block">
 
               </th>
-              <th scope="col" class="p-3">
+              <th scope="col" class="p-3 w-1/2 md:w-2/5">
 
               </th>
             </tr>
             </thead>
             <tbody>
             <tr
-                v-for="(index, n) in benchmarks"
-                :key="index"
-                class="border-b border-gray-700 hover:bg-slate-900"
+                class="border-y border-gray-700 hover:bg-slate-900"
             >
-              <th scope="row" class="p-4 font-medium text-white whitespace-nowrap">
+              <td class="p-4 space-y-4">
+                <p>14 MH/s</p>
+                <div class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+21%</p>
+                  <div class="bg-green-600 h-full rounded-lg " style="width: 21%"></div>
+                </div>
+
+              </td>
+              <td class="hidden md:grid place-content-center h-full p-4 font-medium text-white whitespace-nowrap uppercase">
                 <p>Hash moyen</p>
-              </th>
-              <td class="p-4">
-                <h3>Gigabyte RTX 3070 Windforce 8Go</h3>
               </td>
               <td class="p-4">
-                <h3>Gigabyte</h3>
+                <p>274 kH/s</p>
+              </td>
+            </tr>
+            <tr
+                class="border-y border-gray-700 hover:bg-slate-900"
+            >
+              <td class="p-4">
+                <p>14 MH/s</p>
+              </td>
+              <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
+                <p>Hash moyen</p>
+              </td>
+              <td class="p-4 space-y-4">
+                <p>274 kH/s</p>
+                <div class="h-4 mx-auto w-full md:w-1/2 font-mono text-white text-xs font-bold bg-stripes-green rounded-lg relative">
+                  <p class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">+21%</p>
+                  <div class="bg-green-600 h-full rounded-lg " style="width: 21%"></div>
+                </div>
               </td>
             </tr>
             </tbody>
