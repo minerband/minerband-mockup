@@ -91,7 +91,7 @@
             <h4 class="text-lg font-gilroy-bold tracking-wider text-gray-500 mb-4 sm:mb-6">Contenu</h4>
             <ul class="list-none footer-links border-b border-solid border-transparent font-light text-gray-300">
               <li class="mb-2">
-                <router-link to="/">Blog</router-link>
+                <router-link :to="{name:'blogPage'}">Blog</router-link>
               </li>
               <li class="mb-2">
                 <router-link to="/">Aide</router-link>
@@ -103,7 +103,7 @@
                 <router-link to="/">Qui sommes-nous ?</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/">Contactez-nous</router-link>
+                <router-link :to="{name:'contactPage'}">Contactez-nous</router-link>
               </li>
             </ul>
           </div>
