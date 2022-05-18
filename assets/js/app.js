@@ -24,11 +24,14 @@ import pool from "../vue/pages/pool";
 import singlePool from "../vue/pages/singlePool";
 import singleCoin from "../vue/pages/singleCoin";
 import coin from "../vue/pages/coin";
+import profile from "../vue/pages/profile";
+import compare from "../vue/pages/compare";
 
 const routes = [
     {name: 'homePage', path: '/', component: homepage},
     {name: 'calculatorPage', path: '/calculator', component: calculator},
-    {name: 'comparePage', path: '/compare', component: calculator},
+    {name: 'comparePage', path: '/compare', component: compare},
+    {name: 'profilePage', path: '/profile/:username', component: profile},
     {name: 'contactPage', path: '/contact', component: contact},
     {name: 'brandsPage', path: '/brands', component: brands},
     {name: 'singleBrand', path: '/brands/:slug', component: singleBrand},
