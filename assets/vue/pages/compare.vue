@@ -14,100 +14,36 @@
         </div>
       </div>
 
-      <div class="w-full space-y-4">
-        <div class="rounded-xl p-4 md:p-8 space-y-4 bg-slate-900">
-          <div class="relative w-full flex space-x-4">
-            <div class="w-full">
-              <label for="table-search-carte" class="sr-only">Search hash</label>
-              <input type="number"
-                     id="table-search-carte"
-                     class="border text-sm focus:outline-none rounded-lg block w-full p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                     min="0"
-                     :placeholder="`Entrez votre hash obtenu ici`"
-              >
+      <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-4">
+        <div>
+          <div class="rounded-xl p-8 space-y-4 bg-slate-900">
+            <img src="@/images/Nvidia-GTX-1660-Super.jpg" alt="" class="rounded-xl w-full">
+            <div class="w-full py-2">
+              <div class="h-0.5 mx-auto w-full bg-lime-600"></div>
             </div>
-            <select name="hashType" id="hashType"
-                    class="border text-sm focus:outline-none rounded-lg block p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white">
-              <option value="a" selected>H/s</option>
-              <option value="b">kH/s</option>
-              <option value="c">MH/s</option>
-              <option value="d">GH/s</option>
-              <option value="d">TH/s</option>
-            </select>
-          </div>
-          <div class="relative w-full md:flex md:space-x-4 space-y-4 md:space-y-0">
-            <div class="w-full">
-              <label for="table-search-crypto" class="sr-only">Search crypto</label>
-              <input type="text"
-                     id="table-search-crypto"
-                     class="border text-sm focus:outline-none rounded-lg block w-full p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                     :placeholder="`Rechercher un coin`"
-              >
+            <div>
+              <p><span class="font-bold">Marque: </span>
+                <router-link class="hover:underline" :to="{name: 'singleBrand', params: {slug: 'gigabyte'}}">Gigabyte
+                </router-link>
+              </p>
+              <p><span class="font-bold">Puce: </span>
+                <router-link class="hover:underline" :to="{name: 'singlePuce', params: {slug: 'gtx-1660'}}">GTX 1660
+                </router-link>
+                (
+                <router-link class="hover:underline" :to="{name: 'singleConstructor', params: {slug: 'nvidia'}}">
+                  Nvidia
+                </router-link>
+                )
+              </p>
+              <p><span class="font-bold">Date de création: </span>17 avril 2021</p>
+              <p><span class="font-bold">Fréquence OC/Base: </span>2500MHz/1900MHz</p>
+              <p><span class="font-bold">Bande passante: </span>360Go/s</p>
+              <p><span class="font-bold">Interface mémoire: </span>192 bit(s)</p>
+              <p><span class="font-bold">Consommation: </span>125 W</p>
+              <p><span class="font-bold">Hash moyen: </span>50MH/s</p>
+              <p><span class="font-bold">Nombre de benchmarks: </span>1.021.360</p>
+              <p><span class="font-bold">Prix: </span>250€</p>
             </div>
-            <div class="w-full">
-              <label for="table-search-algo" class="sr-only">Search crypto</label>
-              <input type="text"
-                     id="table-search-algo"
-                     class="border text-sm focus:outline-none rounded-lg block w-full p-3 bg-gray-700 border-gray-600 placeholder-gray-400 text-white"
-                     :placeholder="`Rechercher un algorithme`"
-              >
-            </div>
-          </div>
-          <div class="overflow-x-auto relative rounded-lg">
-            <table class="table-auto w-full text-sm text-left text-gray-400">
-              <thead class="text-xs uppercase bg-gray-700 text-gray-400">
-              <tr>
-                <th scope="col" class="px-6 py-3">
-                  Coin
-                </th>
-                <th scope="col" class="px-6 py-3">
-                  Algorithm
-                </th>
-                <th scope="col" class="px-6 py-3">
-                  par heure (en $)
-                </th>
-                <th scope="col" class="px-6 py-3">
-                  par jour (en $)
-                </th>
-                <th scope="col" class="px-6 py-3">
-                  par semaine (en $)
-                </th>
-              </tr>
-              </thead>
-              <tbody>
-              <tr
-                  class="border-b bg-gray-800 border-gray-700 hover:bg-gray-600"
-                  v-for="(index, n) in 10"
-                  :key="n"
-              >
-                <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                  <router-link
-                      :to="{name: 'singleCoin', params: {slug: 'eth'}}"
-                      class="hover:underline"
-                  >
-                    <h3>Ethereum</h3>
-                  </router-link>
-                </th>
-                <th scope="row" class="px-6 py-4 font-medium text-white whitespace-nowrap">
-                  <router-link
-                      :to="{name: 'singleAlgorithm', params: {slug: 'ethash'}}"
-                      class="hover:underline"
-                  >
-                    Ethash
-                  </router-link>
-                </th>
-                <td class="px-6 py-4">
-                  0.07411
-                </td>
-                <td class="px-6 py-4">
-                  1.77856
-                </td>
-                <td class="px-6 py-4">
-                  12.4499
-                </td>
-              </tr>
-              </tbody>
-            </table>
           </div>
         </div>
       </div>
