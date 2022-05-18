@@ -65,22 +65,25 @@
             <h4 class="text-lg font-gilroy-bold tracking-wider text-gray-500 mb-4 sm:mb-6">Collections</h4>
             <ul class="list-none footer-links border-b border-solid border-transparent font-light text-gray-300">
               <li class="mb-2">
-                <router-link to="/brands">Marques</router-link>
+                <router-link :to="{name:'brandsPage'}">Marques</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/constructors">Constructeurs</router-link>
+                <router-link :to="{name:'constructorPage'}">Constructeurs</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/puces">Puces</router-link>
+                <router-link :to="{name:'pucePage'}">Puces</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/components">Composants</router-link>
+                <router-link :to="{name:'componentPage'}">Composants</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/pools">Pools</router-link>
+                <router-link :to="{name:'poolPage'}">Pools</router-link>
               </li>
               <li class="mb-2">
-                <router-link to="/coins">Coins</router-link>
+                <router-link :to="{name:'coinPage'}">Coins</router-link>
+              </li>
+              <li class="mb-2">
+                <router-link :to="{name:'algorithmPage'}">Algorithmes</router-link>
               </li>
             </ul>
           </div>
