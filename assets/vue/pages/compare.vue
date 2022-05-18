@@ -137,8 +137,9 @@
               <td class="hidden md:grid place-content-center h-full p-4 font-medium text-white whitespace-nowrap uppercase">
                 <p>Hash moyen</p>
               </td>
-              <td class="p-4">
+              <td class="p-4 space-y-4">
                 <p>274 kH/s</p>
+                <div class="h-4 relative"></div>
               </td>
             </tr>
             <tr
@@ -146,6 +147,7 @@
             >
               <td class="p-4">
                 <p>14 MH/s</p>
+                <div class="h-4 relative"></div>
               </td>
               <td class="hidden md:inline p-4 font-medium text-white whitespace-nowrap uppercase">
                 <p>Hash moyen</p>
